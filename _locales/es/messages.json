@@ -1,0 +1,4241 @@
+{
+  "@@locale": {
+    "message": "es"
+  },
+  "appName": {
+    "message": "Kortex-NotebookLM",
+    "description": "Nombre de la extensión"
+  },
+  "appDescription": {
+    "message": "Transforma NotebookLM en tu centro de conocimiento definitivo. Guarda prompts, exporta chats y organiza todas tus interacciones sin problemas.",
+    "description": "Descripción de la extensión"
+  },
+  "sidebar_private": {
+    "message": "Privado",
+    "description": "Translation for sidebar.private"
+  },
+  "sidebar_notebooks": {
+    "message": "Notebooks",
+    "description": "Translation for sidebar.notebooks"
+  },
+  "sidebar_all_notebooks": {
+    "message": "Notebooks",
+    "description": "Translation for sidebar.all_notebooks"
+  },
+  "sidebar_all_sources": {
+    "message": "Todas las Fuentes",
+    "description": "Translation for sidebar.all_sources"
+  },
+  "sidebar_all_artifacts": {
+    "message": "Artefactos",
+    "description": "Translation for sidebar.all_artifacts"
+  },
+  "sidebar_merge_notebooks": {
+    "message": "Fusionar Notebooks",
+    "description": "Translation for sidebar.merge_notebooks"
+  },
+  "sidebar_prompts_library": {
+    "message": "Prompts",
+    "description": "Translation for sidebar.prompts_library"
+  },
+  "sidebar_automation_rules": {
+    "message": "Automatización",
+    "description": "Translation for sidebar.automation_rules"
+  },
+  "sidebar_bulk_import": {
+    "message": "Importación Masiva",
+    "description": "Translation for sidebar.bulk_import"
+  },
+  "sidebar_podcasts": {
+    "message": "Podcasts",
+    "description": "Translation for sidebar.podcasts"
+  },
+  "sidebar_favorites": {
+    "message": "Favoritos",
+    "description": "Translation for sidebar.favorites"
+  },
+  "sidebar_collections": {
+    "message": "Colecciones",
+    "description": "Translation for sidebar.collections"
+  },
+  "sidebar_notebooklm_account": {
+    "message": "Cuenta de NotebookLM",
+    "description": "Translation for sidebar.notebooklm_account"
+  },
+  "sidebar_workspace": {
+    "message": "Espacio de Trabajo de Kortex",
+    "description": "Translation for sidebar.workspace"
+  },
+  "sidebar_collapse": {
+    "message": "Colapsar Barra Lateral",
+    "description": "Translation for sidebar.collapse"
+  },
+  "sidebar_expand": {
+    "message": "Expandir Barra Lateral",
+    "description": "Translation for sidebar.expand"
+  },
+  "sidebar_add": {
+    "message": "Añadir",
+    "description": "Translation for sidebar.add"
+  },
+  "sidebar_views": {
+    "message": "Vistas",
+    "description": "Translation for sidebar.views"
+  },
+  "sidebar_organize": {
+    "message": "Organizar",
+    "description": "Translation for sidebar.organize"
+  },
+  "sidebar_tools": {
+    "message": "Herramientas",
+    "description": "Translation for sidebar.tools"
+  },
+  "sidebar_untitled": {
+    "message": "Sin título",
+    "description": "Translation for sidebar.untitled"
+  },
+  "nav_all_notebooks": {
+    "message": "Todos los Notebooks",
+    "description": "Translation for nav.all_notebooks"
+  },
+  "nav_all_sources": {
+    "message": "Todas las Fuentes",
+    "description": "Translation for nav.all_sources"
+  },
+  "nav_all_artifacts": {
+    "message": "Todos los Artefactos",
+    "description": "Translation for nav.all_artifacts"
+  },
+  "nav_search_placeholder": {
+    "message": "Buscar todo...",
+    "description": "Translation for nav.search_placeholder"
+  },
+  "nav_documentation": {
+    "message": "Documentación",
+    "description": "Translation for nav.documentation"
+  },
+  "header_notebooks": {
+    "message": "Notebooks",
+    "description": "Translation for header.notebooks"
+  },
+  "header_automation_rules": {
+    "message": "Reglas de Automatización",
+    "description": "Translation for header.automation_rules"
+  },
+  "header_bulk_import": {
+    "message": "Importación Masiva",
+    "description": "Translation for header.bulk_import"
+  },
+  "header_podcasts": {
+    "message": "Podcasts",
+    "description": "Translation for header.podcasts"
+  },
+  "header_merge_notebooks": {
+    "message": "Fusionar Notebooks",
+    "description": "Translation for header.merge_notebooks"
+  },
+  "header_prompts_library": {
+    "message": "Biblioteca de Prompts",
+    "description": "Translation for header.prompts_library"
+  },
+  "header_favorites": {
+    "message": "Favoritos",
+    "description": "Translation for header.favorites"
+  },
+  "loading_title": {
+    "message": "Cargando notebooks...",
+    "description": "Translation for loading.title"
+  },
+  "error_title": {
+    "message": "Error al Cargar Notebooks",
+    "description": "Translation for error.title"
+  },
+  "error_message": {
+    "message": "No se pueden obtener tus notebooks. Por favor, inténtalo de nuevo.",
+    "description": "Translation for error.message"
+  },
+  "error_retry": {
+    "message": "Intentar de Nuevo",
+    "description": "Translation for error.retry"
+  },
+  "empty_title": {
+    "message": "Aún No Hay Notebooks",
+    "description": "Translation for empty.title"
+  },
+  "empty_message": {
+    "message": "Comienza creando tu primer notebook en NotebookLM.",
+    "description": "Translation for empty.message"
+  },
+  "empty_open_notebooklm": {
+    "message": "Abrir NotebookLM",
+    "description": "Translation for empty.open_notebooklm"
+  },
+  "table_name": {
+    "message": "Nombre",
+    "description": "Translation for table.name"
+  },
+  "table_sources": {
+    "message": "Fuentes",
+    "description": "Translation for table.sources"
+  },
+  "table_tags": {
+    "message": "Etiquetas",
+    "description": "Translation for table.tags"
+  },
+  "table_collections": {
+    "message": "Colecciones",
+    "description": "Translation for table.collections"
+  },
+  "table_last_edited": {
+    "message": "Última edición",
+    "description": "Translation for table.last_edited"
+  },
+  "table_audio_overview": {
+    "message": "Resumen de audio",
+    "description": "Translation for table.audio_overview"
+  },
+  "table_actions": {
+    "message": "Acciones",
+    "description": "Translation for table.actions"
+  },
+  "table_type": {
+    "message": "Tipo",
+    "description": "Translation for table.type"
+  },
+  "table_title": {
+    "message": "Título",
+    "description": "Translation for table.title"
+  },
+  "table_notebook": {
+    "message": "Notebook",
+    "description": "Translation for table.notebook"
+  },
+  "btn_open": {
+    "message": "Abrir",
+    "description": "Translation for btn.open"
+  },
+  "btn_delete": {
+    "message": "Eliminar",
+    "description": "Translation for btn.delete"
+  },
+  "btn_cancel": {
+    "message": "Cancelar",
+    "description": "Translation for btn.cancel"
+  },
+  "btn_create": {
+    "message": "Crear",
+    "description": "Translation for btn.create"
+  },
+  "btn_save": {
+    "message": "Guardar",
+    "description": "Translation for btn.save"
+  },
+  "btn_close": {
+    "message": "Cerrar",
+    "description": "Translation for btn.close"
+  },
+  "btn_confirm": {
+    "message": "Confirmar",
+    "description": "Translation for btn.confirm"
+  },
+  "btn_filter": {
+    "message": "Filtrar",
+    "description": "Translation for btn.filter"
+  },
+  "btn_sort": {
+    "message": "Ordenar",
+    "description": "Translation for btn.sort"
+  },
+  "btn_search": {
+    "message": "Buscar",
+    "description": "Translation for btn.search"
+  },
+  "btn_download": {
+    "message": "Descargar",
+    "description": "Translation for btn.download"
+  },
+  "btn_copy": {
+    "message": "Copiar",
+    "description": "Translation for btn.copy"
+  },
+  "btn_edit": {
+    "message": "Editar",
+    "description": "Translation for btn.edit"
+  },
+  "btn_preview": {
+    "message": "Vista Previa",
+    "description": "Translation for btn.preview"
+  },
+  "btn_add": {
+    "message": "Añadir",
+    "description": "Translation for btn.add"
+  },
+  "btn_remove": {
+    "message": "Eliminar",
+    "description": "Translation for btn.remove"
+  },
+  "btn_refresh": {
+    "message": "Actualizar",
+    "description": "Translation for btn.refresh"
+  },
+  "btn_new": {
+    "message": "Nuevo",
+    "description": "Translation for btn.new"
+  },
+  "btn_import": {
+    "message": "Importar",
+    "description": "Translation for btn.import"
+  },
+  "btn_export": {
+    "message": "Exportar",
+    "description": "Translation for btn.export"
+  },
+  "btn_merge": {
+    "message": "Fusionar",
+    "description": "Translation for btn.merge"
+  },
+  "btn_sync": {
+    "message": "Sincronizar",
+    "description": "Translation for btn.sync"
+  },
+  "btn_generate": {
+    "message": "Generar",
+    "description": "Translation for btn.generate"
+  },
+  "btn_listen": {
+    "message": "Escuchar",
+    "description": "Translation for btn.listen"
+  },
+  "btn_upgrade": {
+    "message": "Actualizar a Pro",
+    "description": "Translation for btn.upgrade"
+  },
+  "btn_next": {
+    "message": "Siguiente",
+    "description": "Translation for btn.next"
+  },
+  "btn_back": {
+    "message": "Atrás",
+    "description": "Translation for btn.back"
+  },
+  "btn_save_view": {
+    "message": "Guardar vista en colección",
+    "description": "Translation for btn.save_view"
+  },
+  "btn_collection_generate": {
+    "message": "Generar para colección",
+    "description": "Translation for btn.collection_generate"
+  },
+  "btn_examples": {
+    "message": "Ejemplos",
+    "description": "Translation for btn.examples"
+  },
+  "btn_view_link": {
+    "message": "Ver Enlace",
+    "description": "Translation for btn.view_link"
+  },
+  "btn_add_target": {
+    "message": "Añadir destino",
+    "description": "Translation for btn.add_target"
+  },
+  "btn_delete_rule": {
+    "message": "Eliminar Regla",
+    "description": "Translation for btn.delete_rule"
+  },
+  "btn_edit_rule": {
+    "message": "Editar Regla",
+    "description": "Translation for btn.edit_rule"
+  },
+  "btn_delete_episode": {
+    "message": "Eliminar Episodio",
+    "description": "Translation for btn.delete_episode"
+  },
+  "btn_manage_templates": {
+    "message": "Gestionar Plantillas",
+    "description": "Translation for btn.manage_templates"
+  },
+  "btn_generate_audio": {
+    "message": "Generar Audio",
+    "description": "Translation for btn.generate_audio"
+  },
+  "btn_stop": {
+    "message": "Detener",
+    "description": "Translation for btn.stop"
+  },
+  "btn_upgrade_to_pro": {
+    "message": "Actualizar a Pro",
+    "description": "Translation for btn.upgrade_to_pro"
+  },
+  "btn_delete_all": {
+    "message": "Eliminar Todo",
+    "description": "Translation for btn.delete_all"
+  },
+  "btn_adding": {
+    "message": "Añadiendo...",
+    "description": "Translation for btn.adding"
+  },
+  "btn_add_selected": {
+    "message": "Añadir Seleccionados",
+    "description": "Translation for btn.add_selected"
+  },
+  "btn_rename": {
+    "message": "Renombrar",
+    "description": "Translation for btn.rename"
+  },
+  "modal_delete_notebook": {
+    "message": "¿Eliminar notebook?",
+    "description": "Translation for modal.delete_notebook"
+  },
+  "modal_delete_confirm": {
+    "message": "¿Estás seguro de que quieres eliminar <strong>\"{{name}}\"</strong>? Esta acción eliminará permanentemente el notebook y no se puede deshacer.",
+    "description": "Translation for modal.delete_confirm"
+  },
+  "modal_new_notebook": {
+    "message": "Nuevo Notebook",
+    "description": "Translation for modal.new_notebook"
+  },
+  "modal_new_collection": {
+    "message": "Nueva Colección",
+    "description": "Translation for modal.new_collection"
+  },
+  "modal_new_folder": {
+    "message": "Nueva Carpeta",
+    "description": "Translation for modal.new_folder"
+  },
+  "modal_new_prompt": {
+    "message": "Nuevo Prompt",
+    "description": "Translation for modal.new_prompt"
+  },
+  "modal_new_podcast": {
+    "message": "Nuevo Podcast",
+    "description": "Translation for modal.new_podcast"
+  },
+  "modal_edit_prompt": {
+    "message": "Editar Prompt",
+    "description": "Translation for modal.edit_prompt"
+  },
+  "modal_prompt_preview": {
+    "message": "Vista Previa del Prompt",
+    "description": "Translation for modal.prompt_preview"
+  },
+  "modal_add_to_collection": {
+    "message": "Añadir a Colección",
+    "description": "Translation for modal.add_to_collection"
+  },
+  "modal_add_to_podcast": {
+    "message": "Añadir a Podcast",
+    "description": "Translation for modal.add_to_podcast"
+  },
+  "modal_generate_artifact": {
+    "message": "Generar Artefacto",
+    "description": "Translation for modal.generate_artifact"
+  },
+  "modal_generate_all": {
+    "message": "Generar Todo",
+    "description": "Translation for modal.generate_all"
+  },
+  "modal_researcher_config": {
+    "message": "Configuración del Investigador",
+    "description": "Translation for modal.researcher_config"
+  },
+  "modal_source_preview": {
+    "message": "Vista Previa de la Fuente",
+    "description": "Translation for modal.source_preview"
+  },
+  "modal_success": {
+    "message": "Éxito",
+    "description": "Translation for modal.success"
+  },
+  "modal_delete_collection": {
+    "message": "¿Eliminar Colección?",
+    "description": "Translation for modal.delete_collection"
+  },
+  "modal_sign_out_confirm": {
+    "message": "¿Estás seguro de que quieres cerrar sesión?",
+    "description": "Translation for modal.sign_out_confirm"
+  },
+  "modal_delete_collection_desc": {
+    "message": "¿Estás seguro de que quieres eliminar la colección <strong>\"{{name}}\"</strong>? Esto solo eliminará la vista, no los notebooks dentro.",
+    "description": "Translation for modal.delete_collection_desc"
+  },
+  "modal_delete_notebook_bulk": {
+    "message": "¿Eliminar {{count}} Notebooks?",
+    "description": "Translation for modal.delete_notebook_bulk"
+  },
+  "modal_delete_notebook_bulk_desc": {
+    "message": "¿Estás seguro de que quieres eliminar <strong>{{count}} notebooks seleccionados</strong>? Esta acción los eliminará permanentemente y no se puede deshacer.",
+    "description": "Translation for modal.delete_notebook_bulk_desc"
+  },
+  "modal_new_notebook_desc": {
+    "message": "Introduce un nombre para tu nuevo notebook.",
+    "description": "Translation for modal.new_notebook_desc"
+  },
+  "modal_notebook_name_placeholder": {
+    "message": "Nombre del Notebook",
+    "description": "Translation for modal.notebook_name_placeholder"
+  },
+  "modal_create_folder": {
+    "message": "Crear Carpeta",
+    "description": "Translation for modal.create_folder"
+  },
+  "modal_rename_folder": {
+    "message": "Renombrar Carpeta",
+    "description": "Translation for modal.rename_folder"
+  },
+  "modal_rename_folder_desc": {
+    "message": "Actualiza el nombre de la carpeta.",
+    "description": "Translation for modal.rename_folder_desc"
+  },
+  "modal_delete_folder": {
+    "message": "¿Eliminar Carpeta?",
+    "description": "Translation for modal.delete_folder"
+  },
+  "modal_delete_folder_confirm": {
+    "message": "¿Eliminar carpeta \"{{folderName}}\"? Los elementos se moverán a Sin Clasificar.",
+    "description": "Translation for modal.delete_folder_confirm"
+  },
+  "modal_delete_sources": {
+    "message": "¿Eliminar Fuentes?",
+    "description": "Translation for modal.delete_sources"
+  },
+  "modal_delete_sources_desc": {
+    "message": "¿Estás seguro de que quieres eliminar <strong>{{count}} fuentes seleccionadas</strong>? Esta acción no se puede deshacer.",
+    "description": "Translation for modal.delete_sources_desc"
+  },
+  "modal_delete_bad_sources": {
+    "message": "Eliminar Fuentes Defectuosas",
+    "description": "Translation for modal.delete_bad_sources"
+  },
+  "modal_delete_bad_sources_desc": {
+    "message": "Se encontraron {{count}} fuente(s) defectuosa(s) que no se procesaron correctamente. Esto las eliminará de todos los notebooks.",
+    "description": "Translation for modal.delete_bad_sources_desc"
+  },
+  "modal_no_prompts_found": {
+    "message": "No se encontraron prompts.",
+    "description": "Translation for modal.no_prompts_found"
+  },
+  "modal_no_matching_notebooks": {
+    "message": "No se encontraron notebooks coincidentes",
+    "description": "Translation for modal.no_matching_notebooks"
+  },
+  "modal_generate_artifact_desc": {
+    "message": "{{defaultValue}}",
+    "description": "Translation for modal.generate_artifact_desc"
+  },
+  "modal_delete_artifacts": {
+    "message": "Eliminar Artefactos",
+    "description": "Translation for modal.delete_artifacts"
+  },
+  "modal_delete_artifacts_desc": {
+    "message": "¿Estás seguro de que quieres eliminar {{count}} artefacto(s)? Esto no se puede deshacer.",
+    "description": "Translation for modal.delete_artifacts_desc"
+  },
+  "modal_search_tags": {
+    "message": "Buscar etiquetas...",
+    "description": "Translation for modal.search_tags"
+  },
+  "modal_done": {
+    "message": "Hecho",
+    "description": "Translation for modal.done"
+  },
+  "modal_no_tags_found": {
+    "message": "No se encontraron etiquetas",
+    "description": "Translation for modal.no_tags_found"
+  },
+  "modal_remove_notebooks_count": {
+    "message": "¿Eliminar {{count}} notebooks?",
+    "description": "Translation for modal.remove_notebooks_count"
+  },
+  "modal_remove_from_collection": {
+    "message": "¿Eliminar de la colección?",
+    "description": "Translation for modal.remove_from_collection"
+  },
+  "modal_remove_confirm_single": {
+    "message": "¿Estás seguro de que quieres eliminar <strong>\"{{name}}\"</strong> de la colección <strong>\"{{collectionName}}\"</strong>? Seguirá disponible en \"Todos los Notebooks\".",
+    "description": "Translation for modal.remove_confirm_single"
+  },
+  "modal_remove_confirm_bulk": {
+    "message": "¿Estás seguro de que quieres eliminar <strong>{{count}} notebooks seleccionados</strong> de la colección <strong>\"{{collectionName}}\"</strong>? Seguirán disponibles en \"Todos los Notebooks\".",
+    "description": "Translation for modal.remove_confirm_bulk"
+  },
+  "placeholder_notebook_name": {
+    "message": "Introduce un nombre para tu notebook",
+    "description": "Translation for placeholder.notebook_name"
+  },
+  "placeholder_collection_name": {
+    "message": "Introduce el nombre de la colección",
+    "description": "Translation for placeholder.collection_name"
+  },
+  "placeholder_folder_name": {
+    "message": "Nombre de la carpeta",
+    "description": "Translation for placeholder.folder_name"
+  },
+  "placeholder_prompt_title": {
+    "message": "Título del Prompt",
+    "description": "Translation for placeholder.prompt_title"
+  },
+  "placeholder_prompt_content": {
+    "message": "Contenido del prompt",
+    "description": "Translation for placeholder.prompt_content"
+  },
+  "placeholder_search_notebooks": {
+    "message": "Buscar notebooks...",
+    "description": "Translation for placeholder.search_notebooks"
+  },
+  "placeholder_search_prompts": {
+    "message": "Buscar prompts...",
+    "description": "Translation for placeholder.search_prompts"
+  },
+  "placeholder_search_sources": {
+    "message": "Buscar fuentes...",
+    "description": "Translation for placeholder.search_sources"
+  },
+  "placeholder_untitled_source": {
+    "message": "Fuente sin título",
+    "description": "Translation for placeholder.untitled_source"
+  },
+  "placeholder_search_artifacts": {
+    "message": "Buscar artefactos...",
+    "description": "Translation for placeholder.search_artifacts"
+  },
+  "placeholder_filter_by": {
+    "message": "Filtrar por...",
+    "description": "Translation for placeholder.filter_by"
+  },
+  "placeholder_select_notebook": {
+    "message": "Selecciona un notebook...",
+    "description": "Translation for placeholder.select_notebook"
+  },
+  "placeholder_merge_new_notebook": {
+    "message": "ej. Mi Notebook Fusionado",
+    "description": "Translation for placeholder.merge_new_notebook"
+  },
+  "placeholder_merge_search": {
+    "message": "Filtrar notebooks...",
+    "description": "Translation for placeholder.merge_search"
+  },
+  "detail_back": {
+    "message": "Atrás",
+    "description": "Translation for detail.back"
+  },
+  "detail_open_notebook": {
+    "message": "Abrir",
+    "description": "Translation for detail.open_notebook"
+  },
+  "detail_download_sources": {
+    "message": "Descargar Fuentes",
+    "description": "Translation for detail.download_sources"
+  },
+  "detail_generate_brief": {
+    "message": "Generar resumen",
+    "description": "Translation for detail.generate_brief"
+  },
+  "detail_study_guide": {
+    "message": "Guía de Estudio",
+    "description": "Translation for detail.study_guide"
+  },
+  "detail_sync_gdocs": {
+    "message": "Sincronizar GDocs",
+    "description": "Translation for detail.sync_gdocs"
+  },
+  "detail_import_link": {
+    "message": "Importar Enlace",
+    "description": "Translation for detail.import_link"
+  },
+  "detail_delete_sources": {
+    "message": "Eliminar fuentes",
+    "description": "Translation for detail.delete_sources"
+  },
+  "detail_remove_from_collection": {
+    "message": "Eliminar de la colección",
+    "description": "Translation for detail.remove_from_collection"
+  },
+  "detail_delete_notebook": {
+    "message": "Eliminar notebook",
+    "description": "Translation for detail.delete_notebook"
+  },
+  "detail_loading_sources": {
+    "message": "Cargando fuentes...",
+    "description": "Translation for detail.loading_sources"
+  },
+  "detail_no_sources": {
+    "message": "No se encontraron fuentes.",
+    "description": "Translation for detail.no_sources"
+  },
+  "detail_tabs_sources": {
+    "message": "Fuentes",
+    "description": "Translation for detail.tabs.sources"
+  },
+  "detail_tabs_notes": {
+    "message": "Notas",
+    "description": "Translation for detail.tabs.notes"
+  },
+  "detail_tabs_artifacts": {
+    "message": "Artefactos",
+    "description": "Translation for detail.tabs.artifacts"
+  },
+  "detail_new_note": {
+    "message": "+ Nueva Nota",
+    "description": "Translation for detail.new_note"
+  },
+  "detail_select_note": {
+    "message": "Selecciona una nota para ver o crea una nueva.",
+    "description": "Translation for detail.select_note"
+  },
+  "detail_note_title": {
+    "message": "Título de la Nota",
+    "description": "Translation for detail.note_title"
+  },
+  "bulk_import_title": {
+    "message": "Importación Masiva",
+    "description": "Translation for bulk_import.title"
+  },
+  "bulk_import_subtitle": {
+    "message": "Importa múltiples fuentes a la vez desde enlaces, pestañas del navegador o feeds RSS",
+    "description": "Translation for bulk_import.subtitle"
+  },
+  "bulk_import_target_notebook": {
+    "message": "Notebook de Destino",
+    "description": "Translation for bulk_import.target_notebook"
+  },
+  "bulk_import_select_notebook": {
+    "message": "Selecciona un notebook...",
+    "description": "Translation for bulk_import.select_notebook"
+  },
+  "bulk_import_method": {
+    "message": "Método de Importación",
+    "description": "Translation for bulk_import.method"
+  },
+  "bulk_import_tab_links": {
+    "message": "Enlaces",
+    "description": "Translation for bulk_import.tab_links"
+  },
+  "bulk_import_tab_tabs": {
+    "message": "Pestañas del Navegador",
+    "description": "Translation for bulk_import.tab_tabs"
+  },
+  "bulk_import_tab_rss": {
+    "message": "Feed RSS",
+    "description": "Translation for bulk_import.tab_rss"
+  },
+  "bulk_import_tab_csv": {
+    "message": "Subir CSV",
+    "description": "Translation for bulk_import.tab_csv"
+  },
+  "bulk_import_tab_crawler": {
+    "message": "Rastreador Web",
+    "description": "Translation for bulk_import.tab_crawler"
+  },
+  "bulk_import_links_desc": {
+    "message": "Pega una URL por línea. Validaremos e importaremos automáticamente todos los enlaces HTTP/HTTPS válidos de tu lista.",
+    "description": "Translation for bulk_import.links_desc"
+  },
+  "bulk_import_tabs_desc": {
+    "message": "Selecciona las pestañas del navegador que quieres importar. Las páginas del sistema de Chrome y las páginas de extensiones se filtran automáticamente.",
+    "description": "Translation for bulk_import.tabs_desc"
+  },
+  "bulk_import_rss_desc": {
+    "message": "Introduce una URL de feed RSS para obtener automáticamente los artículos más recientes. Perfecto para mantenerte al día con blogs y sitios de noticias.",
+    "description": "Translation for bulk_import.rss_desc"
+  },
+  "bulk_import_csv_desc": {
+    "message": "Sube un archivo CSV con URLs en la primera columna (empezando desde la fila 2). Asegúrate de que la primera fila contenga encabezados de columna.",
+    "description": "Translation for bulk_import.csv_desc"
+  },
+  "bulk_import_crawler_desc": {
+    "message": "Introduce una URL para escanear enlaces. También puedes escanear páginas vinculadas recursivamente hasta la profundidad especificada.",
+    "description": "Translation for bulk_import.crawler_desc"
+  },
+  "bulk_import_links_placeholder": {
+    "message": "https://ejemplo.com/articulo1\nhttps://ejemplo.com/articulo2",
+    "description": "Translation for bulk_import.links_placeholder"
+  },
+  "bulk_import_import_links": {
+    "message": "🔗 Importar Enlaces",
+    "description": "Translation for bulk_import.import_links"
+  },
+  "bulk_import_import_tabs": {
+    "message": "🗂️ Importar Pestañas Seleccionadas",
+    "description": "Translation for bulk_import.import_tabs"
+  },
+  "bulk_import_domain_router": {
+    "message": "Enrutador de Dominios",
+    "description": "Translation for bulk_import.domain_router"
+  },
+  "bulk_import_fetch_feed": {
+    "message": "📡 Obtener Feed",
+    "description": "Translation for bulk_import.fetch_feed"
+  },
+  "bulk_import_csv_sample": {
+    "message": "📥 Descargar CSV de Ejemplo",
+    "description": "Translation for bulk_import.csv_sample"
+  },
+  "bulk_import_csv_upload": {
+    "message": "Haz clic para subir o arrastra y suelta",
+    "description": "Translation for bulk_import.csv_upload"
+  },
+  "bulk_import_csv_max_size": {
+    "message": "Solo archivos CSV (Máx 5MB)",
+    "description": "Translation for bulk_import.csv_max_size"
+  },
+  "bulk_import_start_crawling": {
+    "message": "🔍 Comenzar Rastreo",
+    "description": "Translation for bulk_import.start_crawling"
+  },
+  "bulk_import_crawl_depth": {
+    "message": "Profundidad de Rastreo",
+    "description": "Translation for bulk_import.crawl_depth"
+  },
+  "bulk_import_depth_level_1": {
+    "message": "Nivel 1: Solo Página Actual",
+    "description": "Translation for bulk_import.depth_level_1"
+  },
+  "bulk_import_depth_level_2": {
+    "message": "Nivel 2: Páginas vinculadas desde la página actual",
+    "description": "Translation for bulk_import.depth_level_2"
+  },
+  "bulk_import_pro_feature": {
+    "message": "🔒 Función Pro",
+    "description": "Translation for bulk_import.pro_feature"
+  },
+  "bulk_import_pro_rss": {
+    "message": "La importación de Feed RSS está disponible para usuarios Pro.",
+    "description": "Translation for bulk_import.pro_rss"
+  },
+  "bulk_import_pro_csv": {
+    "message": "La subida de CSV está disponible para usuarios Pro.",
+    "description": "Translation for bulk_import.pro_csv"
+  },
+  "bulk_import_pro_crawler": {
+    "message": "El Rastreador Web está disponible para usuarios Pro.",
+    "description": "Translation for bulk_import.pro_crawler"
+  },
+  "bulk_import_select_items": {
+    "message": "Selecciona elementos para importar",
+    "description": "Translation for bulk_import.select_items"
+  },
+  "bulk_import_select_all": {
+    "message": "Seleccionar Todo",
+    "description": "Translation for bulk_import.select_all"
+  },
+  "bulk_import_deselect_all": {
+    "message": "Deseleccionar Todo",
+    "description": "Translation for bulk_import.deselect_all"
+  },
+  "bulk_import_import_selected": {
+    "message": "Importar Seleccionados",
+    "description": "Translation for bulk_import.import_selected"
+  },
+  "bulk_import_cancel": {
+    "message": "Cancelar",
+    "description": "Translation for bulk_import.cancel"
+  },
+  "bulk_import_status_ready": {
+    "message": "Listo para importar...",
+    "description": "Translation for bulk_import.status_ready"
+  },
+  "bulk_import_pro_rss_desc": {
+    "message": "La importación de Feed RSS está disponible para usuarios Pro. Actualiza para obtener e importar automáticamente artículos de feeds RSS.",
+    "description": "Translation for bulk_import.pro_rss_desc"
+  },
+  "bulk_import_rss_url_label": {
+    "message": "URL del Feed RSS",
+    "description": "Translation for bulk_import.rss_url_label"
+  },
+  "bulk_import_rss_count_label": {
+    "message": "Número de Elementos",
+    "description": "Translation for bulk_import.rss_count_label"
+  },
+  "bulk_import_pro_csv_desc": {
+    "message": "La subida de CSV está disponible para usuarios Pro. Actualiza para importar cientos de enlaces a la vez desde archivos CSV.",
+    "description": "Translation for bulk_import.pro_csv_desc"
+  },
+  "bulk_import_csv_upload_desc": {
+    "message": "Sube un archivo CSV con URLs en la primera columna (empezando desde la fila 2). Asegúrate de que la primera fila contenga encabezados de columna.",
+    "description": "Translation for bulk_import.csv_upload_desc"
+  },
+  "bulk_import_csv_upload_text": {
+    "message": "Haz clic para subir o arrastra y suelta",
+    "description": "Translation for bulk_import.csv_upload_text"
+  },
+  "bulk_import_csv_limits": {
+    "message": "Solo archivos CSV (Máx 5MB)",
+    "description": "Translation for bulk_import.csv_limits"
+  },
+  "bulk_import_btn_import_csv": {
+    "message": "Importar desde CSV",
+    "description": "Translation for bulk_import.btn_import_csv"
+  },
+  "bulk_import_domain_router_tooltip": {
+    "message": "Usa el Enrutador de Dominios para enrutar automáticamente los enlaces de CSV a sus notebooks designados",
+    "description": "Translation for bulk_import.domain_router_tooltip"
+  },
+  "bulk_import_crawler_gate_desc": {
+    "message": "El Rastreador Web está disponible para usuarios Pro. Escanea sitios web completos e importa todas las fuentes relevantes a la vez.",
+    "description": "Translation for bulk_import.crawler_gate_desc"
+  },
+  "bulk_import_crawl_start_url": {
+    "message": "URL de Inicio",
+    "description": "Translation for bulk_import.crawl_start_url"
+  },
+  "bulk_import_crawl_depth_label": {
+    "message": "Profundidad de Rastreo",
+    "description": "Translation for bulk_import.crawl_depth_label"
+  },
+  "bulk_import_crawl_start_btn": {
+    "message": "Comenzar Rastreo",
+    "description": "Translation for bulk_import.crawl_start_btn"
+  },
+  "bulk_import_crawl_found_empty": {
+    "message": "Se encontraron 0 enlaces",
+    "description": "Translation for bulk_import.crawl_found_empty"
+  },
+  "bulk_import_crawl_found_count": {
+    "message": "Se encontraron {{count}} enlaces",
+    "description": "Translation for bulk_import.crawl_found_count"
+  },
+  "merge_title": {
+    "message": "Fusionar Notebooks",
+    "description": "Translation for merge.title"
+  },
+  "merge_subtitle": {
+    "message": "Selecciona notebooks para fusionar en un nuevo notebook.",
+    "description": "Translation for merge.subtitle"
+  },
+  "merge_new_name": {
+    "message": "Nombre del Nuevo Notebook",
+    "description": "Translation for merge.new_name"
+  },
+  "merge_search": {
+    "message": "Buscar Notebooks",
+    "description": "Translation for merge.search"
+  },
+  "merge_delete_originals": {
+    "message": "Eliminar originales",
+    "description": "Translation for merge.delete_originals"
+  },
+  "merge_notebook_name": {
+    "message": "Nombre del Notebook",
+    "description": "Translation for merge.notebook_name"
+  },
+  "merge_selected_count": {
+    "message": "{{count}} notebooks seleccionados",
+    "description": "Translation for merge.selected_count"
+  },
+  "merge_select_at_least_two": {
+    "message": "Por favor, selecciona al menos dos notebooks para fusionar.",
+    "description": "Translation for merge.select_at_least_two"
+  },
+  "merge_enter_name": {
+    "message": "Por favor, introduce un nombre para el nuevo notebook.",
+    "description": "Translation for merge.enter_name"
+  },
+  "merge_no_match": {
+    "message": "No hay notebooks que coincidan con tu búsqueda.",
+    "description": "Translation for merge.no_match"
+  },
+  "merge_no_notebooks": {
+    "message": "No se encontraron notebooks.",
+    "description": "Translation for merge.no_notebooks"
+  },
+  "prompts_folders": {
+    "message": "Carpetas",
+    "description": "Translation for prompts.folders"
+  },
+  "prompts_prompts": {
+    "message": "Prompts",
+    "description": "Translation for prompts.prompts"
+  },
+  "prompts_new_folder": {
+    "message": "Nueva carpeta",
+    "description": "Translation for prompts.new_folder"
+  },
+  "prompts_new_prompt": {
+    "message": "Nuevo Prompt",
+    "description": "Translation for prompts.new_prompt"
+  },
+  "prompts_search": {
+    "message": "Buscar prompts...",
+    "description": "Translation for prompts.search"
+  },
+  "prompts_new_folder_title": {
+    "message": "Nueva Carpeta",
+    "description": "Translation for prompts.new_folder_title"
+  },
+  "prompts_new_folder_desc": {
+    "message": "Introduce un nombre para tu carpeta.",
+    "description": "Translation for prompts.new_folder_desc"
+  },
+  "prompts_folder_name": {
+    "message": "Nombre de la carpeta",
+    "description": "Translation for prompts.folder_name"
+  },
+  "prompts_no_prompts": {
+    "message": "No se encontraron prompts.",
+    "description": "Translation for prompts.no_prompts"
+  },
+  "prompts_loading": {
+    "message": "Cargando prompts...",
+    "description": "Translation for prompts.loading"
+  },
+  "prompts_all_prompts": {
+    "message": "Todos los Prompts",
+    "description": "Translation for prompts.all_prompts"
+  },
+  "prompts_favorites": {
+    "message": "Favoritos",
+    "description": "Translation for prompts.favorites"
+  },
+  "prompts_folder": {
+    "message": "Carpeta",
+    "description": "Translation for prompts.folder"
+  },
+  "prompts_tags": {
+    "message": "Etiquetas",
+    "description": "Translation for prompts.tags"
+  },
+  "prompts_copy_prompt": {
+    "message": "Copiar Prompt",
+    "description": "Translation for prompts.copy_prompt"
+  },
+  "prompts_copied": {
+    "message": "¡Copiado!",
+    "description": "Translation for prompts.copied"
+  },
+  "collection_generate": {
+    "message": "Generar para colección",
+    "description": "Translation for collection.generate"
+  },
+  "collection_remove_title": {
+    "message": "¿Eliminar de la Colección?",
+    "description": "Translation for collection.remove_title"
+  },
+  "collection_remove_desc": {
+    "message": "¿Eliminar \"{{notebookName}}\" de la colección \"{{collectionName}}\"?",
+    "description": "Translation for collection.remove_desc"
+  },
+  "notebook_source_count": {
+    "message": "{{count}} fuentes",
+    "description": "Translation for notebook.source_count"
+  },
+  "notebook_source_count_one": {
+    "message": "{{count}} fuente",
+    "description": "Translation for notebook.source_count_one"
+  },
+  "notebook_empty_sources": {
+    "message": "0 fuentes",
+    "description": "Translation for notebook.empty_sources"
+  },
+  "notebook_empty_tags": {
+    "message": "Vacío",
+    "description": "Translation for notebook.empty_tags"
+  },
+  "alert_failed_to_add_notebooks": {
+    "message": "No se pudieron añadir algunos notebooks. Por favor, inténtalo de nuevo.",
+    "description": "Translation for alert.failed_to_add_notebooks"
+  },
+  "audio_listen_title": {
+    "message": "Escuchar resumen de audio",
+    "description": "Translation for audio.listen_title"
+  },
+  "audio_listen": {
+    "message": "Escuchar",
+    "description": "Translation for audio.listen"
+  },
+  "audio_download_title": {
+    "message": "Descargar resumen de audio",
+    "description": "Translation for audio.download_title"
+  },
+  "audio_add_to_podcast_title": {
+    "message": "Añadir a podcast",
+    "description": "Translation for audio.add_to_podcast_title"
+  },
+  "audio_delete_title": {
+    "message": "Eliminar resumen de audio",
+    "description": "Translation for audio.delete_title"
+  },
+  "audio_generate_title": {
+    "message": "Generar resumen de audio",
+    "description": "Translation for audio.generate_title"
+  },
+  "audio_generating": {
+    "message": "Generando…",
+    "description": "Translation for audio.generating"
+  },
+  "audio_generate": {
+    "message": "Generar Audio",
+    "description": "Translation for audio.generate"
+  },
+  "audio_title": {
+    "message": "AUDIOS",
+    "description": "Translation for audio.title"
+  },
+  "audio_no_audios_yet": {
+    "message": "Aún no hay audios",
+    "description": "Translation for audio.no_audios_yet"
+  },
+  "audio_generate_audio": {
+    "message": "Generar Audio",
+    "description": "Translation for audio.generate_audio"
+  },
+  "audio_generating_status": {
+    "message": "Generando…",
+    "description": "Translation for audio.generating_status"
+  },
+  "audio_generating_toast": {
+    "message": "Generando Resumen de Audio...",
+    "description": "Translation for audio.generating_toast"
+  },
+  "audio_generating_sub": {
+    "message": "Esto puede tardar hasta 5 minutos.",
+    "description": "Translation for audio.generating_sub"
+  },
+  "audio_limit_reached": {
+    "message": "Límite diario alcanzado para resúmenes de audio",
+    "description": "Translation for audio.limit_reached"
+  },
+  "audio_no_sources": {
+    "message": "El notebook no tiene fuentes",
+    "description": "Translation for audio.no_sources"
+  },
+  "audio_add_source_first": {
+    "message": "Añade al menos una fuente antes de generar audio.",
+    "description": "Translation for audio.add_source_first"
+  },
+  "audio_generating_message": {
+    "message": "El resumen de audio se está generando…",
+    "description": "Translation for audio.generating_message"
+  },
+  "podcasts_your_podcasts": {
+    "message": "Tus Podcasts",
+    "description": "Translation for podcasts.your_podcasts"
+  },
+  "podcasts_select_podcast": {
+    "message": "Selecciona un podcast de la barra lateral para ver los episodios.",
+    "description": "Translation for podcasts.select_podcast"
+  },
+  "podcasts_no_episodes": {
+    "message": "Aún no hay audios guardados.",
+    "description": "Translation for podcasts.no_episodes"
+  },
+  "podcasts_play_all": {
+    "message": "Reproducir Todo",
+    "description": "Translation for podcasts.play_all"
+  },
+  "podcasts_rss_feed": {
+    "message": "RSS del Podcast",
+    "description": "Translation for podcasts.rss_feed"
+  },
+  "podcasts_upgrade_title": {
+    "message": "Transforma Tu Conocimiento en Podcasts",
+    "description": "Translation for podcasts.upgrade_title"
+  },
+  "podcasts_upgrade_desc": {
+    "message": "Convierte tus Resúmenes de Audio en feeds de podcast personalizados. Escucha tu investigación sobre la marcha.",
+    "description": "Translation for podcasts.upgrade_desc"
+  },
+  "podcasts_player_play": {
+    "message": "Reproducir Todo",
+    "description": "Translation for podcasts.player_play"
+  },
+  "podcasts_player_pause": {
+    "message": "Pausar",
+    "description": "Translation for podcasts.player_pause"
+  },
+  "podcasts_player_speed": {
+    "message": "Velocidad",
+    "description": "Translation for podcasts.player_speed"
+  },
+  "podcasts_remove_episodes_title": {
+    "message": "¿Eliminar del podcast?",
+    "description": "Translation for podcasts.remove_episodes_title"
+  },
+  "podcasts_remove_episodes_desc": {
+    "message": "¿Estás seguro de que quieres eliminar {{count}} episodios seleccionados de \"{{podcastName}}\"? El audio/notebooks no se eliminarán.",
+    "description": "Translation for podcasts.remove_episodes_desc"
+  },
+  "podcasts_delete_episodes_title": {
+    "message": "¿Eliminar Episodios del Podcast?",
+    "description": "Translation for podcasts.delete_episodes_title"
+  },
+  "podcasts_delete_episodes_desc": {
+    "message": "¿Estás seguro de que quieres eliminar {{count}} episodios seleccionados? Esto los eliminará del podcast pero mantendrá los notebooks originales.",
+    "description": "Translation for podcasts.delete_episodes_desc"
+  },
+  "podcasts_delete_podcast_title": {
+    "message": "¿Eliminar Podcast?",
+    "description": "Translation for podcasts.delete_podcast_title"
+  },
+  "podcasts_delete_podcast_desc": {
+    "message": "¿Estás seguro de que quieres eliminar \"{{podcastName}}\"? Esto eliminará el podcast y todos sus episodios.",
+    "description": "Translation for podcasts.delete_podcast_desc"
+  },
+  "podcasts_btn_remove": {
+    "message": "Eliminar",
+    "description": "Translation for podcasts.btn_remove"
+  },
+  "podcasts_btn_delete_episodes": {
+    "message": "Eliminar Episodios",
+    "description": "Translation for podcasts.btn_delete_episodes"
+  },
+  "podcasts_no_episodes_to_delete": {
+    "message": "Los elementos seleccionados no tienen notebooks asociados.",
+    "description": "Translation for podcasts.no_episodes_to_delete"
+  },
+  "podcasts_removing_episodes": {
+    "message": "Eliminando episodios...",
+    "description": "Translation for podcasts.removing_episodes"
+  },
+  "podcasts_episodes_removed": {
+    "message": "Se eliminaron {{count}} episodios.",
+    "description": "Translation for podcasts.episodes_removed"
+  },
+  "podcasts_deleting_episodes": {
+    "message": "Eliminando episodios...",
+    "description": "Translation for podcasts.deleting_episodes"
+  },
+  "podcasts_episodes_deleted": {
+    "message": "Se eliminaron {{count}} episodios.",
+    "description": "Translation for podcasts.episodes_deleted"
+  },
+  "podcasts_no_podcasts_yet": {
+    "message": "Aún no hay podcasts",
+    "description": "Translation for podcasts.no_podcasts_yet"
+  },
+  "podcasts_pin": {
+    "message": "Fijar",
+    "description": "Translation for podcasts.pin"
+  },
+  "podcasts_unpin": {
+    "message": "Desfijar",
+    "description": "Translation for podcasts.unpin"
+  },
+  "podcasts_rename": {
+    "message": "Renombrar",
+    "description": "Translation for podcasts.rename"
+  },
+  "podcasts_delete_podcast": {
+    "message": "Eliminar",
+    "description": "Translation for podcasts.delete_podcast"
+  },
+  "podcasts_max_pinned_podcasts": {
+    "message": "Puedes fijar hasta 3 podcasts.",
+    "description": "Translation for podcasts.max_pinned_podcasts"
+  },
+  "podcasts_upload_success": {
+    "message": "Subida exitosa",
+    "description": "Translation for podcasts.upload_success"
+  },
+  "podcasts_uploading_episode": {
+    "message": "Subiendo episodio...",
+    "description": "Translation for podcasts.uploading_episode"
+  },
+  "podcasts_uploading_episode_sub": {
+    "message": "Por favor espera",
+    "description": "Translation for podcasts.uploading_episode_sub"
+  },
+  "podcasts_upload_complete": {
+    "message": "Subida completada",
+    "description": "Translation for podcasts.upload_complete"
+  },
+  "podcasts_upload_failed": {
+    "message": "Error en la subida",
+    "description": "Translation for podcasts.upload_failed"
+  },
+  "podcasts_upload_failed_sub": {
+    "message": "Por favor, inténtalo de nuevo",
+    "description": "Translation for podcasts.upload_failed_sub"
+  },
+  "podcasts_preparing_audio_for_rss": {
+    "message": "Preparando audio para RSS...",
+    "description": "Translation for podcasts.preparing_audio_for_rss"
+  },
+  "podcasts_preparing_audio_for_rss_sub": {
+    "message": "Esto puede tardar un momento",
+    "description": "Translation for podcasts.preparing_audio_for_rss_sub"
+  },
+  "podcasts_rss_upload_failed": {
+    "message": "Error en subida RSS",
+    "description": "Translation for podcasts.rss_upload_failed"
+  },
+  "podcasts_rss_upload_failed_sub": {
+    "message": "Por favor, inténtalo de nuevo",
+    "description": "Translation for podcasts.rss_upload_failed_sub"
+  },
+  "podcasts_audio_ready_for_rss": {
+    "message": "Audio listo para RSS",
+    "description": "Translation for podcasts.audio_ready_for_rss"
+  },
+  "podcasts_audio_ready_for_rss_sub": {
+    "message": "Tu episodio ya está disponible",
+    "description": "Translation for podcasts.audio_ready_for_rss_sub"
+  },
+  "podcasts_create_new": {
+    "message": "Crear Nuevo Podcast",
+    "description": "Translation for podcasts.create_new"
+  },
+  "podcasts_create_new_desc": {
+    "message": "Añadir a un nuevo podcast",
+    "description": "Translation for podcasts.create_new_desc"
+  },
+  "podcasts_create_new_title": {
+    "message": "Crear Nuevo Podcast",
+    "description": "Translation for podcasts.create_new_title"
+  },
+  "podcasts_create_new_description": {
+    "message": "Introduce un nombre para tu nuevo podcast. El audio se añadirá automáticamente.",
+    "description": "Translation for podcasts.create_new_description"
+  },
+  "podcasts_podcast_name_placeholder": {
+    "message": "Mi Podcast",
+    "description": "Translation for podcasts.podcast_name_placeholder"
+  },
+  "podcasts_creating": {
+    "message": "Creando podcast...",
+    "description": "Translation for podcasts.creating"
+  },
+  "podcasts_created_and_added": {
+    "message": "Podcast creado y audio añadido",
+    "description": "Translation for podcasts.created_and_added"
+  },
+  "podcasts_create_failed": {
+    "message": "Error al crear podcast",
+    "description": "Translation for podcasts.create_failed"
+  },
+  "podcasts_create_podcast_first": {
+    "message": "Crea un podcast primero para añadir episodios de audio",
+    "description": "Translation for podcasts.create_podcast_first"
+  },
+  "podcasts_change_cover": {
+    "message": "Cambiar Portada",
+    "description": "Translation for podcasts.change_cover"
+  },
+  "podcasts_upload_audio": {
+    "message": "Subir Audio",
+    "description": "Translation for podcasts.upload_audio"
+  },
+  "podcasts_upload_artwork": {
+    "message": "Subir Arte",
+    "description": "Translation for podcasts.upload_artwork"
+  },
+  "podcasts_category": {
+    "message": "Categoría",
+    "description": "Translation for podcasts.category"
+  },
+  "podcasts_set_category": {
+    "message": "Establecer Categoría",
+    "description": "Translation for podcasts.set_category"
+  },
+  "podcasts_set_category_current": {
+    "message": "Establecer Categoría (Actual: {{category}})",
+    "description": "Translation for podcasts.set_category_current"
+  },
+  "podcasts_category_modal_title": {
+    "message": "Categoría del Podcast",
+    "description": "Translation for podcasts.category_modal_title"
+  },
+  "podcasts_category_modal_desc": {
+    "message": "Establece la categoría RSS usada por las plataformas de podcast (por ejemplo: Tecnología, Educación, Negocios).",
+    "description": "Translation for podcasts.category_modal_desc"
+  },
+  "podcasts_category_placeholder": {
+    "message": "Tecnología",
+    "description": "Translation for podcasts.category_placeholder"
+  },
+  "podcasts_category_updated": {
+    "message": "Categoría de podcast actualizada",
+    "description": "Translation for podcasts.category_updated"
+  },
+  "podcasts_category_badge_title": {
+    "message": "Categoría: {{category}}",
+    "description": "Translation for podcasts.category_badge_title"
+  },
+  "podcasts_download_zip": {
+    "message": "Descargar ZIP",
+    "description": "Translation for podcasts.download_zip"
+  },
+  "podcasts_no_episodes_to_download": {
+    "message": "No hay episodios para descargar",
+    "description": "Translation for podcasts.no_episodes_to_download"
+  },
+  "podcasts_more": {
+    "message": "Más",
+    "description": "Translation for podcasts.more"
+  },
+  "podcasts_subtitle_desc": {
+    "message": "Cura tu feed, publica arte limpio y comparte una experiencia de escucha pulida.",
+    "description": "Translation for podcasts.subtitle_desc"
+  },
+  "podcasts_already_added_everywhere": {
+    "message": "Ya se añadió en todas partes",
+    "description": "Translation for podcasts.already_added_everywhere"
+  },
+  "podcasts_no_matches": {
+    "message": "No hay coincidencias",
+    "description": "Translation for podcasts.no_matches"
+  },
+  "podcasts_try_different_search": {
+    "message": "Prueba una búsqueda diferente.",
+    "description": "Translation for podcasts.try_different_search"
+  },
+  "podcasts_adding": {
+    "message": "Añadiendo...",
+    "description": "Translation for podcasts.adding"
+  },
+  "podcasts_add": {
+    "message": "Añadir",
+    "description": "Translation for podcasts.add"
+  },
+  "podcasts_retry": {
+    "message": "Reintentar",
+    "description": "Translation for podcasts.retry"
+  },
+  "podcasts_retrying": {
+    "message": "Reintentando...",
+    "description": "Translation for podcasts.retrying"
+  },
+  "podcasts_retry_rss_upload": {
+    "message": "Reintentar subida RSS",
+    "description": "Translation for podcasts.retry_rss_upload"
+  },
+  "podcasts_processing": {
+    "message": "Procesando",
+    "description": "Translation for podcasts.processing"
+  },
+  "podcasts_failed": {
+    "message": "Fallido",
+    "description": "Translation for podcasts.failed"
+  },
+  "podcasts_ready": {
+    "message": "Listo",
+    "description": "Translation for podcasts.ready"
+  },
+  "podcasts_audio_overview": {
+    "message": "Resumen de Audio",
+    "description": "Translation for podcasts.audio_overview"
+  },
+  "podcasts_episode_one": {
+    "message": "{{count}} episodio",
+    "description": "Translation for podcasts.episode_one"
+  },
+  "podcasts_episode_other": {
+    "message": "{{count}} episodios",
+    "description": "Translation for podcasts.episode_other"
+  },
+  "podcasts_in": {
+    "message": "en",
+    "description": "Translation for podcasts.in"
+  },
+  "podcasts_all_podcasts_have_audio": {
+    "message": "Este audio ya está en todos los podcasts",
+    "description": "Translation for podcasts.all_podcasts_have_audio"
+  },
+  "podcasts_upsell_title": {
+    "message": "Transforma Tu Conocimiento en Podcasts",
+    "description": "Translation for podcasts.upsell_title"
+  },
+  "podcasts_upsell_desc": {
+    "message": "Convierte tus Resúmenes de Audio en feeds de podcast personalizados. Escucha tu investigación sobre la marcha, organiza episodios en playlists y nunca te pierdas una idea con feeds RSS automáticos.",
+    "description": "Translation for podcasts.upsell_desc"
+  },
+  "podcasts_upsell_feature1_title": {
+    "message": "Feeds de Podcast Personalizados",
+    "description": "Translation for podcasts.upsell_feature1_title"
+  },
+  "podcasts_upsell_feature1_desc": {
+    "message": "Crea playlists de podcast ilimitadas y obtén URLs de feeds RSS para escuchar en tu app de podcast favorita.",
+    "description": "Translation for podcasts.upsell_feature1_desc"
+  },
+  "podcasts_upsell_feature2_title": {
+    "message": "Sincronización Automática",
+    "description": "Translation for podcasts.upsell_feature2_title"
+  },
+  "podcasts_upsell_feature2_desc": {
+    "message": "Los nuevos Resúmenes de Audio aparecen automáticamente en tu feed de podcast. No se requiere trabajo manual.",
+    "description": "Translation for podcasts.upsell_feature2_desc"
+  },
+  "podcasts_upsell_feature3_title": {
+    "message": "Playlists Inteligentes",
+    "description": "Translation for podcasts.upsell_feature3_title"
+  },
+  "podcasts_upsell_feature3_desc": {
+    "message": "Organiza episodios por tema, proyecto o prioridad. Perfecto para sesiones de aprendizaje enfocadas.",
+    "description": "Translation for podcasts.upsell_feature3_desc"
+  },
+  "podcasts_upsell_feature4_title": {
+    "message": "Reproductor Integrado",
+    "description": "Translation for podcasts.upsell_feature4_title"
+  },
+  "podcasts_upsell_feature4_desc": {
+    "message": "Escucha directamente en el dashboard con controles de reproducción, ajuste de velocidad y seguimiento de progreso.",
+    "description": "Translation for podcasts.upsell_feature4_desc"
+  },
+  "podcasts_upsell_feature5_title": {
+    "message": "Subir Audio Personalizado",
+    "description": "Translation for podcasts.upsell_feature5_title"
+  },
+  "podcasts_upsell_feature5_desc": {
+    "message": "Añade tus propios archivos de audio a podcasts. Mezcla contenido generado por IA con grabaciones y entrevistas.",
+    "description": "Translation for podcasts.upsell_feature5_desc"
+  },
+  "podcasts_upsell_feature6_title": {
+    "message": "Descargar y Exportar",
+    "description": "Translation for podcasts.upsell_feature6_title"
+  },
+  "podcasts_upsell_feature6_desc": {
+    "message": "Descarga episodios individuales o playlists completas como archivos ZIP para escuchar sin conexión.",
+    "description": "Translation for podcasts.upsell_feature6_desc"
+  },
+  "artifacts_all_types": {
+    "message": "Todos los Tipos",
+    "description": "Translation for artifacts.all_types"
+  },
+  "artifacts_flashcards": {
+    "message": "Flashcards",
+    "description": "Translation for artifacts.flashcards"
+  },
+  "artifacts_audio_overview": {
+    "message": "Resumen de Audio",
+    "description": "Translation for artifacts.audio_overview"
+  },
+  "artifacts_briefing_doc": {
+    "message": "Documento de Resumen",
+    "description": "Translation for artifacts.briefing_doc"
+  },
+  "artifacts_study_guide": {
+    "message": "Guía de Estudio",
+    "description": "Translation for artifacts.study_guide"
+  },
+  "artifacts_faq": {
+    "message": "Preguntas Frecuentes",
+    "description": "Translation for artifacts.faq"
+  },
+  "artifacts_timeline": {
+    "message": "Línea de Tiempo",
+    "description": "Translation for artifacts.timeline"
+  },
+  "artifacts_table_of_contents": {
+    "message": "Tabla de Contenidos",
+    "description": "Translation for artifacts.table_of_contents"
+  },
+  "artifacts_note": {
+    "message": "Nota",
+    "description": "Translation for artifacts.note"
+  },
+  "artifacts_slide": {
+    "message": "Diapositiva",
+    "description": "Translation for artifacts.slide"
+  },
+  "artifacts_quiz": {
+    "message": "Cuestionario",
+    "description": "Translation for artifacts.quiz"
+  },
+  "artifacts_podcast": {
+    "message": "Podcast",
+    "description": "Translation for artifacts.podcast"
+  },
+  "artifacts_video": {
+    "message": "Video",
+    "description": "Translation for artifacts.video"
+  },
+  "artifacts_document": {
+    "message": "Documento",
+    "description": "Translation for artifacts.document"
+  },
+  "artifacts_summary": {
+    "message": "Resumen",
+    "description": "Translation for artifacts.summary"
+  },
+  "artifacts_report": {
+    "message": "Reporte",
+    "description": "Translation for artifacts.report"
+  },
+  "artifacts_outline": {
+    "message": "Esquema",
+    "description": "Translation for artifacts.outline"
+  },
+  "artifacts_plan": {
+    "message": "Plan",
+    "description": "Translation for artifacts.plan"
+  },
+  "artifacts_guide": {
+    "message": "Guía",
+    "description": "Translation for artifacts.guide"
+  },
+  "artifacts_cheat_sheet": {
+    "message": "Hoja de Referencia",
+    "description": "Translation for artifacts.cheat_sheet"
+  },
+  "artifacts_mind_map": {
+    "message": "Mapa Mental",
+    "description": "Translation for artifacts.mind_map"
+  },
+  "artifacts_infographics": {
+    "message": "Infografías",
+    "description": "Translation for artifacts.infographics"
+  },
+  "artifacts_video_overview": {
+    "message": "Resumen de Video",
+    "description": "Translation for artifacts.video_overview"
+  },
+  "artifacts_download": {
+    "message": "Descargar",
+    "description": "Translation for artifacts.download"
+  },
+  "artifacts_download_all": {
+    "message": "Descargar Todo",
+    "description": "Translation for artifacts.download_all"
+  },
+  "artifacts_title": {
+    "message": "Todos los Artefactos",
+    "description": "Translation for artifacts.title"
+  },
+  "artifacts_search": {
+    "message": "Buscar artefactos...",
+    "description": "Translation for artifacts.search"
+  },
+  "artifacts_open_notebook_tooltip": {
+    "message": "Abrir notebook",
+    "description": "Translation for artifacts.open_notebook_tooltip"
+  },
+  "artifacts_view_artifact_tooltip": {
+    "message": "Ver artefacto",
+    "description": "Translation for artifacts.view_artifact_tooltip"
+  },
+  "artifacts_download_tooltip": {
+    "message": "Descargar",
+    "description": "Translation for artifacts.download_tooltip"
+  },
+  "artifacts_loading": {
+    "message": "Cargando artefactos...",
+    "description": "Translation for artifacts.loading"
+  },
+  "artifacts_no_artifacts": {
+    "message": "No se encontraron artefactos.",
+    "description": "Translation for artifacts.no_artifacts"
+  },
+  "artifacts_move_to_folder": {
+    "message": "Mover a Carpeta",
+    "description": "Translation for artifacts.move_to_folder"
+  },
+  "artifacts_new_folder": {
+    "message": "Nueva Carpeta",
+    "description": "Translation for artifacts.new_folder"
+  },
+  "artifacts_all_folders": {
+    "message": "Todas las Carpetas",
+    "description": "Translation for artifacts.all_folders"
+  },
+  "artifacts_unfiled": {
+    "message": "Sin Clasificar",
+    "description": "Translation for artifacts.unfiled"
+  },
+  "artifacts_selected_count": {
+    "message": "{{count}} seleccionados",
+    "description": "Translation for artifacts.selected_count"
+  },
+  "artifacts_selected_count_types": {
+    "message": "{{count}} tipos seleccionados",
+    "description": "Translation for artifacts.selected_count_types"
+  },
+  "artifacts_folder_empty_title": {
+    "message": "{{folderName}} está vacía",
+    "description": "Translation for artifacts.folder_empty_title"
+  },
+  "artifacts_folder_empty_desc": {
+    "message": "Selecciona artefactos de \"Todos los Artefactos\" y muévelos aquí.",
+    "description": "Translation for artifacts.folder_empty_desc"
+  },
+  "artifacts_new_folder_desc": {
+    "message": "Crea una nueva carpeta para artefactos.",
+    "description": "Translation for artifacts.new_folder_desc"
+  },
+  "artifacts_filter_notebook": {
+    "message": "El notebook es...",
+    "description": "Translation for artifacts.filter_notebook"
+  },
+  "artifacts_filter_type": {
+    "message": "El tipo es...",
+    "description": "Translation for artifacts.filter_type"
+  },
+  "artifacts_search_types": {
+    "message": "Buscar tipos...",
+    "description": "Translation for artifacts.search_types"
+  },
+  "artifacts_notebook": {
+    "message": "Notebook",
+    "description": "Translation for artifacts.notebook"
+  },
+  "artifacts_all_filters_active": {
+    "message": "Todos los filtros activos",
+    "description": "Translation for artifacts.all_filters_active"
+  },
+  "artifacts_move_selected_to": {
+    "message": "Mover seleccionados a…",
+    "description": "Translation for artifacts.move_selected_to"
+  },
+  "artifacts_search_folders": {
+    "message": "Buscar carpetas…",
+    "description": "Translation for artifacts.search_folders"
+  },
+  "artifacts_create_folder_ellipsis": {
+    "message": "Crear carpeta…",
+    "description": "Translation for artifacts.create_folder_ellipsis"
+  },
+  "artifacts_no_folders_found": {
+    "message": "No se encontraron carpetas",
+    "description": "Translation for artifacts.no_folders_found"
+  },
+  "artifacts_deleting_toast": {
+    "message": "Eliminando...",
+    "description": "Translation for artifacts.deleting_toast"
+  },
+  "artifacts_deleted_toast": {
+    "message": "Artefactos eliminados",
+    "description": "Translation for artifacts.deleted_toast"
+  },
+  "artifacts_delete_failed_toast": {
+    "message": "Error al eliminar",
+    "description": "Translation for artifacts.delete_failed_toast"
+  },
+  "artifacts_moved_one": {
+    "message": "Se movió 1 artefacto a {{folderName}}",
+    "description": "Translation for artifacts.moved_one"
+  },
+  "artifacts_moved_multiple": {
+    "message": "Se movieron {{count}} artefactos a {{folderName}}",
+    "description": "Translation for artifacts.moved_multiple"
+  },
+  "artifacts_no_folders": {
+    "message": "No se encontraron carpetas",
+    "description": "Translation for artifacts.no_folders"
+  },
+  "artifacts_move_to_podcast": {
+    "message": "Añadir a Podcast",
+    "description": "Translation for artifacts.move_to_podcast"
+  },
+  "artifacts_move_to_podcast_tooltip": {
+    "message": "Mover a Podcast",
+    "description": "Translation for artifacts.move_to_podcast_tooltip"
+  },
+  "artifacts_no_audio_url": {
+    "message": "No se encontró URL de audio",
+    "description": "Translation for artifacts.no_audio_url"
+  },
+  "artifacts_adding_to_podcast": {
+    "message": "Añadiendo a podcast...",
+    "description": "Translation for artifacts.adding_to_podcast"
+  },
+  "artifacts_added_to_podcast": {
+    "message": "Añadido a podcast",
+    "description": "Translation for artifacts.added_to_podcast"
+  },
+  "artifacts_already_in_podcast": {
+    "message": "Ya está en el podcast",
+    "description": "Translation for artifacts.already_in_podcast"
+  },
+  "artifacts_failed_to_add_to_podcast": {
+    "message": "Error al añadir al podcast",
+    "description": "Translation for artifacts.failed_to_add_to_podcast"
+  },
+  "artifacts_all_podcasts_have_audio": {
+    "message": "Este audio ya está en todos los podcasts",
+    "description": "Translation for artifacts.all_podcasts_have_audio"
+  },
+  "artifacts_notebook_pill": {
+    "message": "Notebook: {{name}}",
+    "description": "Translation for artifacts.notebook_pill"
+  },
+  "artifacts_type_pill": {
+    "message": "Tipo: {{type}}",
+    "description": "Translation for artifacts.type_pill"
+  },
+  "artifacts_type": {
+    "message": "Tipo",
+    "description": "Translation for artifacts.type"
+  },
+  "sources_all_folders": {
+    "message": "Todas las Carpetas",
+    "description": "Translation for sources.all_folders"
+  },
+  "sources_unfiled": {
+    "message": "Sin Clasificar",
+    "description": "Translation for sources.unfiled"
+  },
+  "sources_new_folder": {
+    "message": "Nueva Carpeta",
+    "description": "Translation for sources.new_folder"
+  },
+  "sources_move_to_folder": {
+    "message": "Mover a Carpeta",
+    "description": "Translation for sources.move_to_folder"
+  },
+  "sources_create_notebook": {
+    "message": "Crear Notebook",
+    "description": "Translation for sources.create_notebook"
+  },
+  "sources_add_to_notebook": {
+    "message": "Añadir a Notebook",
+    "description": "Translation for sources.add_to_notebook"
+  },
+  "sources_delete": {
+    "message": "Eliminar",
+    "description": "Translation for sources.delete"
+  },
+  "sources_delete_bad": {
+    "message": "Eliminar Fuentes Defectuosas",
+    "description": "Translation for sources.delete_bad"
+  },
+  "sources_sync_gdocs": {
+    "message": "Sincronizar GDocs",
+    "description": "Translation for sources.sync_gdocs"
+  },
+  "sources_refresh": {
+    "message": "Actualizar",
+    "description": "Translation for sources.refresh"
+  },
+  "sources_filter": {
+    "message": "Filtrar",
+    "description": "Translation for sources.filter"
+  },
+  "sources_search": {
+    "message": "Buscar fuentes...",
+    "description": "Translation for sources.search"
+  },
+  "sources_loading": {
+    "message": "Cargando fuentes...",
+    "description": "Translation for sources.loading"
+  },
+  "sources_no_sources": {
+    "message": "No se encontraron fuentes.",
+    "description": "Translation for sources.no_sources"
+  },
+  "sources_download_tooltip": {
+    "message": "Descargar fuentes seleccionadas",
+    "description": "Translation for sources.download_tooltip"
+  },
+  "sources_create_nb_tooltip": {
+    "message": "Crear notebook desde seleccionados",
+    "description": "Translation for sources.create_nb_tooltip"
+  },
+  "sources_add_nb_tooltip": {
+    "message": "Añadir fuentes seleccionadas a un notebook",
+    "description": "Translation for sources.add_nb_tooltip"
+  },
+  "sources_delete_tooltip": {
+    "message": "Eliminar fuentes seleccionadas",
+    "description": "Translation for sources.delete_tooltip"
+  },
+  "sources_delete_bad_label": {
+    "message": "Eliminar Fuentes Defectuosas",
+    "description": "Translation for sources.delete_bad_label"
+  },
+  "sources_sync_tooltip": {
+    "message": "Sincronizar Google Docs",
+    "description": "Translation for sources.sync_tooltip"
+  },
+  "sources_refresh_tooltip": {
+    "message": "Actualizar",
+    "description": "Translation for sources.refresh_tooltip"
+  },
+  "sources_filter_notebook": {
+    "message": "Notebook",
+    "description": "Translation for sources.filter_notebook"
+  },
+  "sources_filter_tag": {
+    "message": "Etiqueta",
+    "description": "Translation for sources.filter_tag"
+  },
+  "sources_filter_highlight": {
+    "message": "Color de Resaltado",
+    "description": "Translation for sources.filter_highlight"
+  },
+  "sources_filter_notebook_is": {
+    "message": "El notebook es…",
+    "description": "Translation for sources.filter_notebook_is"
+  },
+  "sources_filter_tag_is": {
+    "message": "La etiqueta es…",
+    "description": "Translation for sources.filter_tag_is"
+  },
+  "sources_filter_highlight_is": {
+    "message": "El resaltado es…",
+    "description": "Translation for sources.filter_highlight_is"
+  },
+  "sources_all_notebooks": {
+    "message": "Todos los Notebooks",
+    "description": "Translation for sources.all_notebooks"
+  },
+  "sources_all_tags": {
+    "message": "Todas las Etiquetas",
+    "description": "Translation for sources.all_tags"
+  },
+  "sources_no_tags_created": {
+    "message": "Aún no se han creado etiquetas",
+    "description": "Translation for sources.no_tags_created"
+  },
+  "sources_no_matching_tags": {
+    "message": "No hay etiquetas coincidentes",
+    "description": "Translation for sources.no_matching_tags"
+  },
+  "sources_clear_filter": {
+    "message": "Limpiar filtro",
+    "description": "Translation for sources.clear_filter"
+  },
+  "sources_all_filters_active": {
+    "message": "Todos los filtros activos",
+    "description": "Translation for sources.all_filters_active"
+  },
+  "sources_search_notebooks": {
+    "message": "Buscar notebooks...",
+    "description": "Translation for sources.search_notebooks"
+  },
+  "sources_search_tags": {
+    "message": "Buscar etiquetas...",
+    "description": "Translation for sources.search_tags"
+  },
+  "sources_no_highlight": {
+    "message": "Sin resaltado",
+    "description": "Translation for sources.no_highlight"
+  },
+  "pagination_rows_per_page": {
+    "message": "Filas por página",
+    "description": "Translation for pagination.rows_per_page"
+  },
+  "pagination_page_of": {
+    "message": "Página {{current}} de {{total}}",
+    "description": "Translation for pagination.page_of"
+  },
+  "pagination_selected_count": {
+    "message": "{{selected}} de {{total}} fila(s) seleccionada(s).",
+    "description": "Translation for pagination.selected_count"
+  },
+  "pagination_first_page": {
+    "message": "Ir a la primera página",
+    "description": "Translation for pagination.first_page"
+  },
+  "pagination_prev_page": {
+    "message": "Ir a la página anterior",
+    "description": "Translation for pagination.prev_page"
+  },
+  "pagination_next_page": {
+    "message": "Ir a la siguiente página",
+    "description": "Translation for pagination.next_page"
+  },
+  "pagination_last_page": {
+    "message": "Ir a la última página",
+    "description": "Translation for pagination.last_page"
+  },
+  "pagination_rows_all": {
+    "message": "Todos",
+    "description": "Translation for pagination.rows_all"
+  },
+  "filter_filter_by": {
+    "message": "FILTRAR POR",
+    "description": "Translation for filter.filter_by"
+  },
+  "filter_name": {
+    "message": "Nombre",
+    "description": "Translation for filter.name"
+  },
+  "filter_tags": {
+    "message": "Etiquetas",
+    "description": "Translation for filter.tags"
+  },
+  "filter_highlight": {
+    "message": "Resaltado",
+    "description": "Translation for filter.highlight"
+  },
+  "filter_name_contains": {
+    "message": "El nombre contiene...",
+    "description": "Translation for filter.name_contains"
+  },
+  "filter_tags_contains": {
+    "message": "Las etiquetas contienen...",
+    "description": "Translation for filter.tags_contains"
+  },
+  "filter_highlight_is": {
+    "message": "El resaltado es...",
+    "description": "Translation for filter.highlight_is"
+  },
+  "filter_clear": {
+    "message": "Limpiar filtro",
+    "description": "Translation for filter.clear"
+  },
+  "filter_all_filters_active": {
+    "message": "Todos los filtros activos",
+    "description": "Translation for filter.all_filters_active"
+  },
+  "filter_type_and_press_enter": {
+    "message": "Escribe y presiona Enter...",
+    "description": "Translation for filter.type_and_press_enter"
+  },
+  "filter_no_keywords_added": {
+    "message": "No se añadieron palabras clave",
+    "description": "Translation for filter.no_keywords_added"
+  },
+  "filter_none": {
+    "message": "Sin resaltado",
+    "description": "Translation for filter.none"
+  },
+  "filter_no_tags": {
+    "message": "Aún no se han creado etiquetas",
+    "description": "Translation for filter.no_tags"
+  },
+  "filter_no_matching_tags": {
+    "message": "No hay etiquetas coincidentes",
+    "description": "Translation for filter.no_matching_tags"
+  },
+  "general_all": {
+    "message": "Todos",
+    "description": "Translation for general.all"
+  },
+  "general_unknown_trigger": {
+    "message": "Disparador Desconocido",
+    "description": "Translation for general.unknown_trigger"
+  },
+  "general_processing": {
+    "message": "Procesando...",
+    "description": "Translation for general.processing"
+  },
+  "general_deleting": {
+    "message": "Eliminando...",
+    "description": "Translation for general.deleting"
+  },
+  "general_removing": {
+    "message": "Eliminando...",
+    "description": "Translation for general.removing"
+  },
+  "general_optional": {
+    "message": "Opcional",
+    "description": "Translation for general.optional"
+  },
+  "status_loading_tabs": {
+    "message": "Cargando pestañas...",
+    "description": "Translation for status.loading_tabs"
+  },
+  "status_no_tabs_found": {
+    "message": "No se encontraron pestañas",
+    "description": "Translation for status.no_tabs_found"
+  },
+  "status_fetching_rss": {
+    "message": "Obteniendo feed RSS...",
+    "description": "Translation for status.fetching_rss"
+  },
+  "status_importing_links": {
+    "message": "Importando {{count}} enlace(s)...",
+    "description": "Translation for status.importing_links"
+  },
+  "status_importing_progress": {
+    "message": "Importando {{current}}/{{total}}...",
+    "description": "Translation for status.importing_progress"
+  },
+  "status_stopping": {
+    "message": "Deteniendo...",
+    "description": "Translation for status.stopping"
+  },
+  "status_parsing_csv": {
+    "message": "Analizando archivo CSV...",
+    "description": "Translation for status.parsing_csv"
+  },
+  "status_crawling": {
+    "message": "Rastreando...",
+    "description": "Translation for status.crawling"
+  },
+  "account_detected": {
+    "message": "detectado",
+    "description": "Translation for account.detected"
+  },
+  "account_default": {
+    "message": "predeterminado",
+    "description": "Translation for account.default"
+  },
+  "account_showing_notebooks": {
+    "message": "Mostrando notebooks de {{email}}",
+    "description": "Translation for account.showing_notebooks"
+  },
+  "account_switching": {
+    "message": "Cambiando cuenta...",
+    "description": "Translation for account.switching"
+  },
+  "account_switch_failed": {
+    "message": "Error al cambiar de cuenta",
+    "description": "Translation for account.switch_failed"
+  },
+  "account_no_accounts_found": {
+    "message": "No se encontraron cuentas",
+    "description": "Translation for account.no_accounts_found"
+  },
+  "account_no_accounts_available": {
+    "message": "No hay cuentas disponibles",
+    "description": "Translation for account.no_accounts_available"
+  },
+  "account_error_loading_accounts": {
+    "message": "Error al cargar cuentas",
+    "description": "Translation for account.error_loading_accounts"
+  },
+  "account_tier_basic": {
+    "message": "Básico",
+    "description": "Translation for account.tier_basic"
+  },
+  "account_tier_pro": {
+    "message": "Pro",
+    "description": "Translation for account.tier_pro"
+  },
+  "account_tier_lifetime": {
+    "message": "De por Vida",
+    "description": "Translation for account.tier_lifetime"
+  },
+  "account_not_logged_in": {
+    "message": "No has iniciado sesión",
+    "description": "Translation for account.not_logged_in"
+  },
+  "account_error_loading_account": {
+    "message": "Error al cargar cuenta",
+    "description": "Translation for account.error_loading_account"
+  },
+  "account_loading": {
+    "message": "Cargando cuentas...",
+    "description": "Translation for account.loading"
+  },
+  "account_no_accounts": {
+    "message": "No se encontraron cuentas",
+    "description": "Translation for account.no_accounts"
+  },
+  "account_manage_subscription": {
+    "message": "Gestionar Suscripción",
+    "description": "Translation for account.manage_subscription"
+  },
+  "account_sign_out": {
+    "message": "Cerrar Sesión",
+    "description": "Translation for account.sign_out"
+  },
+  "account_basic": {
+    "message": "Básico",
+    "description": "Translation for account.basic"
+  },
+  "account_pro": {
+    "message": "Pro",
+    "description": "Translation for account.pro"
+  },
+  "account_lifetime": {
+    "message": "De por Vida",
+    "description": "Translation for account.lifetime"
+  },
+  "sort_sort_by": {
+    "message": "ORDENAR POR",
+    "description": "Translation for sort.sort_by"
+  },
+  "sort_most_recent_newest": {
+    "message": "Más reciente (Más nuevo primero)",
+    "description": "Translation for sort.most_recent_newest"
+  },
+  "sort_most_recent_oldest": {
+    "message": "Más reciente (Más viejo primero)",
+    "description": "Translation for sort.most_recent_oldest"
+  },
+  "sort_name_az": {
+    "message": "Nombre (A → Z)",
+    "description": "Translation for sort.name_az"
+  },
+  "sort_name_za": {
+    "message": "Nombre (Z → A)",
+    "description": "Translation for sort.name_za"
+  },
+  "sort_last_edited_newest": {
+    "message": "Última edición (Más nuevo primero)",
+    "description": "Translation for sort.last_edited_newest"
+  },
+  "sort_last_edited_oldest": {
+    "message": "Última edición (Más viejo primero)",
+    "description": "Translation for sort.last_edited_oldest"
+  },
+  "search_placeholder": {
+    "message": "Buscar notebooks, colecciones, fuentes, etiquetas...",
+    "description": "Translation for search.placeholder"
+  },
+  "search_open": {
+    "message": "abrir",
+    "description": "Translation for search.open"
+  },
+  "search_navigate": {
+    "message": "navegar",
+    "description": "Translation for search.navigate"
+  },
+  "search_no_results": {
+    "message": "No se encontraron resultados",
+    "description": "Translation for search.no_results"
+  },
+  "toast_copied": {
+    "message": "Copiado al portapapeles",
+    "description": "Translation for toast.copied"
+  },
+  "toast_saved": {
+    "message": "Guardado exitosamente",
+    "description": "Translation for toast.saved"
+  },
+  "toast_deleted": {
+    "message": "Eliminado exitosamente",
+    "description": "Translation for toast.deleted"
+  },
+  "toast_created": {
+    "message": "Creado exitosamente",
+    "description": "Translation for toast.created"
+  },
+  "toast_updated": {
+    "message": "Actualizado exitosamente",
+    "description": "Translation for toast.updated"
+  },
+  "toast_merging": {
+    "message": "Fusionando...",
+    "description": "Translation for toast.merging"
+  },
+  "toast_merging_notebooks": {
+    "message": "Fusionando notebooks...",
+    "description": "Translation for toast.merging_notebooks"
+  },
+  "toast_will_open_auto": {
+    "message": "Se abrirá automáticamente cuando esté listo.",
+    "description": "Translation for toast.will_open_auto"
+  },
+  "toast_creating_merged_notebook": {
+    "message": "Creando Notebook Fusionado...",
+    "description": "Translation for toast.creating_merged_notebook"
+  },
+  "toast_ready_shortly": {
+    "message": "Estará listo en breve.",
+    "description": "Translation for toast.ready_shortly"
+  },
+  "toast_moving_sources": {
+    "message": "Moviendo Fuentes...",
+    "description": "Translation for toast.moving_sources"
+  },
+  "toast_processing_n_notebooks": {
+    "message": "Procesando {{count}} notebooks...",
+    "description": "Translation for toast.processing_n_notebooks"
+  },
+  "toast_processing_n_of_m_sources": {
+    "message": "Procesando {{processed}} de {{total}} fuentes...",
+    "description": "Translation for toast.processing_n_of_m_sources"
+  },
+  "toast_merge_incomplete": {
+    "message": "Fusión Incompleta",
+    "description": "Translation for toast.merge_incomplete"
+  },
+  "toast_merge_incomplete_sub": {
+    "message": "Se creó \"{{newName}}\" con {{totalMoved}} fuentes.\n\n⚠️ {{failedCount}} fuente(s) no se pudieron añadir (límite de notebook alcanzado):\n{{failedList}}",
+    "description": "Translation for toast.merge_incomplete_sub"
+  },
+  "toast_merge_complete": {
+    "message": "Fusión Completada",
+    "description": "Translation for toast.merge_complete"
+  },
+  "toast_merge_complete_sub": {
+    "message": "Se creó \"{{newName}}\" con {{totalMoved}} fuentes.",
+    "description": "Translation for toast.merge_complete_sub"
+  },
+  "toast_opening_shortly": {
+    "message": "Abriendo en breve…",
+    "description": "Translation for toast.opening_shortly"
+  },
+  "toast_waiting_for_nlm": {
+    "message": "Esperando a que NotebookLM esté listo.",
+    "description": "Translation for toast.waiting_for_nlm"
+  },
+  "toast_notebook_opened": {
+    "message": "Notebook abierto",
+    "description": "Translation for toast.notebook_opened"
+  },
+  "toast_notebook_created": {
+    "message": "Notebook Creado",
+    "description": "Translation for toast.notebook_created"
+  },
+  "toast_notebook_created_sub": {
+    "message": "\"{{name}}\" se ha creado exitosamente.",
+    "description": "Translation for toast.notebook_created_sub"
+  },
+  "toast_domain_router_pro": {
+    "message": "El Enrutador de Dominios es una Función Pro",
+    "description": "Translation for toast.domain_router_pro"
+  },
+  "toast_domain_router_pro_desc": {
+    "message": "Actualiza a Pro para enrutar automáticamente enlaces a notebooks designados.",
+    "description": "Translation for toast.domain_router_pro_desc"
+  },
+  "toast_import_limit_reached": {
+    "message": "Límite Diario de Importación Alcanzado",
+    "description": "Translation for toast.import_limit_reached"
+  },
+  "toast_import_limit_desc": {
+    "message": "Has usado todas las 10 importaciones de hoy. ¡Vuelve mañana o actualiza a Pro para importaciones ilimitadas!",
+    "description": "Translation for toast.import_limit_desc"
+  },
+  "toast_import_complete": {
+    "message": "Importación Completada",
+    "description": "Translation for toast.import_complete"
+  },
+  "toast_import_complete_sub": {
+    "message": "Se importaron exitosamente {{success}} de {{total}} fuente(s){{failed}}",
+    "description": "Translation for toast.import_complete_sub"
+  },
+  "toast_merged_success": {
+    "message": "¡Notebooks fusionados!",
+    "description": "Translation for toast.merged_success"
+  },
+  "toast_merge_failed": {
+    "message": "Error al fusionar",
+    "description": "Translation for toast.merge_failed"
+  },
+  "toast_generating": {
+    "message": "Generando...",
+    "description": "Translation for toast.generating"
+  },
+  "toast_completed": {
+    "message": "Completado",
+    "description": "Translation for toast.completed"
+  },
+  "toast_syncing": {
+    "message": "Sincronizando...",
+    "description": "Translation for toast.syncing"
+  },
+  "toast_sync_complete": {
+    "message": "Sincronización completada",
+    "description": "Translation for toast.sync_complete"
+  },
+  "toast_import_failed": {
+    "message": "Error en la Importación",
+    "description": "Translation for toast.import_failed"
+  },
+  "toast_no_sources_imported": {
+    "message": "No se importaron fuentes exitosamente.",
+    "description": "Translation for toast.no_sources_imported"
+  },
+  "toast_import_stopped": {
+    "message": "Importación Detenida",
+    "description": "Translation for toast.import_stopped"
+  },
+  "toast_import_stopped_desc": {
+    "message": "La importación fue detenida por el usuario. Se importaron {{count}} fuente(s).",
+    "description": "Translation for toast.import_stopped_desc"
+  },
+  "toast_pro_feature": {
+    "message": "Función Pro",
+    "description": "Translation for toast.pro_feature"
+  },
+  "toast_csv_pro_desc": {
+    "message": "La Subida de CSV solo está disponible para usuarios Pro.",
+    "description": "Translation for toast.csv_pro_desc"
+  },
+  "toast_domain_router_pro_csv_desc": {
+    "message": "Actualiza a Pro para enrutar automáticamente subidas de CSV a notebooks designados.",
+    "description": "Translation for toast.domain_router_pro_csv_desc"
+  },
+  "toast_deleting": {
+    "message": "Eliminando...",
+    "description": "Translation for toast.deleting"
+  },
+  "toast_artifacts_deleted": {
+    "message": "Artefactos eliminados",
+    "description": "Translation for toast.artifacts_deleted"
+  },
+  "toast_delete_failed": {
+    "message": "Error al eliminar",
+    "description": "Translation for toast.delete_failed"
+  },
+  "toast_curator_adding": {
+    "message": "Añadiendo audio a podcast…",
+    "description": "Translation for toast.curator_adding"
+  },
+  "toast_curator_added": {
+    "message": "Añadido al podcast",
+    "description": "Translation for toast.curator_added"
+  },
+  "toast_curator_failed": {
+    "message": "No se pudo añadir el audio",
+    "description": "Translation for toast.curator_failed"
+  },
+  "toast_pipeline_adding": {
+    "message": "Añadiendo episodio al podcast…",
+    "description": "Translation for toast.pipeline_adding"
+  },
+  "toast_pipeline_added": {
+    "message": "Episodio añadido al podcast",
+    "description": "Translation for toast.pipeline_added"
+  },
+  "toast_pipeline_failed": {
+    "message": "Error al añadir episodio",
+    "description": "Translation for toast.pipeline_failed"
+  },
+  "toast_cleanup_finished_with_errors": {
+    "message": "Limpieza terminada con errores",
+    "description": "Translation for toast.cleanup_finished_with_errors"
+  },
+  "toast_cleanup_complete": {
+    "message": "Limpieza completada",
+    "description": "Translation for toast.cleanup_complete"
+  },
+  "toast_deleted_bad_sources_sub": {
+    "message": "Se eliminaron {{count}} fuente(s) defectuosa(s).{{checksFailed}}",
+    "description": "Translation for toast.deleted_bad_sources_sub"
+  },
+  "toast_cleanup_failed": {
+    "message": "Error en la limpieza",
+    "description": "Translation for toast.cleanup_failed"
+  },
+  "error_failed_to_open_subscription": {
+    "message": "Error al abrir gestión de suscripción. Por favor, inténtalo de nuevo.",
+    "description": "Translation for error.failed_to_open_subscription"
+  },
+  "error_failed_to_sign_out": {
+    "message": "Error al cerrar sesión. Por favor, inténtalo de nuevo.",
+    "description": "Translation for error.failed_to_sign_out"
+  },
+  "error_failed_to_load_notebooks": {
+    "message": "Error al cargar notebooks",
+    "description": "Translation for error.failed_to_load_notebooks"
+  },
+  "error_failed_to_open_notebook": {
+    "message": "Error al abrir notebook. Por favor, inténtalo de nuevo.",
+    "description": "Translation for error.failed_to_open_notebook"
+  },
+  "error_failed_to_create_notebook": {
+    "message": "Error al crear nuevo notebook",
+    "description": "Translation for error.failed_to_create_notebook"
+  },
+  "error_failed_to_load_tabs": {
+    "message": "Error al cargar pestañas",
+    "description": "Translation for error.failed_to_load_tabs"
+  },
+  "error_unable_to_verify_subscription": {
+    "message": "No se pudo verificar la suscripción",
+    "description": "Translation for error.unable_to_verify_subscription"
+  },
+  "error_please_try_again": {
+    "message": "Por favor, inténtalo de nuevo.",
+    "description": "Translation for error.please_try_again"
+  },
+  "error_no_notebook_selected": {
+    "message": "No se seleccionó notebook",
+    "description": "Translation for error.no_notebook_selected"
+  },
+  "error_select_notebook_first": {
+    "message": "Por favor, selecciona un notebook de destino primero.",
+    "description": "Translation for error.select_notebook_first"
+  },
+  "error_no_links_provided": {
+    "message": "No se proporcionaron enlaces",
+    "description": "Translation for error.no_links_provided"
+  },
+  "error_enter_one_url": {
+    "message": "Por favor, introduce al menos una URL.",
+    "description": "Translation for error.enter_one_url"
+  },
+  "error_no_valid_urls": {
+    "message": "No se encontraron URLs válidas",
+    "description": "Translation for error.no_valid_urls"
+  },
+  "error_enter_valid_urls": {
+    "message": "Por favor, introduce URLs HTTP/HTTPS válidas.",
+    "description": "Translation for error.enter_valid_urls"
+  },
+  "error_no_rss_url": {
+    "message": "No se proporcionó URL de RSS",
+    "description": "Translation for error.no_rss_url"
+  },
+  "error_enter_rss_url": {
+    "message": "Por favor, introduce una URL de feed RSS.",
+    "description": "Translation for error.enter_rss_url"
+  },
+  "error_failed_to_fetch_rss": {
+    "message": "Error al obtener feed RSS",
+    "description": "Translation for error.failed_to_fetch_rss"
+  },
+  "error_no_rss_items": {
+    "message": "No se encontraron elementos en el feed RSS",
+    "description": "Translation for error.no_rss_items"
+  },
+  "error_rss_empty_invalid": {
+    "message": "El feed puede estar vacío o ser inválido.",
+    "description": "Translation for error.rss_empty_invalid"
+  },
+  "error_no_items_selected": {
+    "message": "No se seleccionaron elementos",
+    "description": "Translation for error.no_items_selected"
+  },
+  "error_an_error_occurred": {
+    "message": "Ocurrió un error.",
+    "description": "Translation for error.an_error_occurred"
+  },
+  "error_invalid_csv": {
+    "message": "Archivo CSV inválido",
+    "description": "Translation for error.invalid_csv"
+  },
+  "error_csv_min_rows": {
+    "message": "El CSV debe tener al menos una fila de encabezado y una fila de datos.",
+    "description": "Translation for error.csv_min_rows"
+  },
+  "error_no_valid_urls_found": {
+    "message": "No se encontraron URLs válidas",
+    "description": "Translation for error.no_valid_urls_found"
+  },
+  "error_no_valid_urls_csv_desc": {
+    "message": "No se encontraron URLs HTTP/HTTPS válidas en la primera columna.",
+    "description": "Translation for error.no_valid_urls_csv_desc"
+  },
+  "error_failed_to_parse_csv": {
+    "message": "Error al analizar CSV",
+    "description": "Translation for error.failed_to_parse_csv"
+  },
+  "error_unknown_error": {
+    "message": "Error desconocido",
+    "description": "Translation for error.unknown_error"
+  },
+  "error_no_url_provided": {
+    "message": "No se proporcionó URL",
+    "description": "Translation for error.no_url_provided"
+  },
+  "error_invalid_url": {
+    "message": "URL inválida",
+    "description": "Translation for error.invalid_url"
+  },
+  "error_no_links_found": {
+    "message": "No se encontraron enlaces",
+    "description": "Translation for error.no_links_found"
+  },
+  "error_crawl_failed": {
+    "message": "Error en el rastreo",
+    "description": "Translation for error.crawl_failed"
+  },
+  "error_try_again": {
+    "message": "Por favor, inténtalo de nuevo.",
+    "description": "Translation for error.try_again"
+  },
+  "researcher_amt": {
+    "message": "Cant",
+    "description": "Translation for researcher.amt"
+  },
+  "researcher_lvl": {
+    "message": "Niv",
+    "description": "Translation for researcher.lvl"
+  },
+  "researcher_fewer": {
+    "message": "Menos",
+    "description": "Translation for researcher.fewer"
+  },
+  "researcher_standard": {
+    "message": "Estándar",
+    "description": "Translation for researcher.standard"
+  },
+  "researcher_more": {
+    "message": "Más",
+    "description": "Translation for researcher.more"
+  },
+  "researcher_easy": {
+    "message": "Fácil",
+    "description": "Translation for researcher.easy"
+  },
+  "researcher_medium": {
+    "message": "Medio",
+    "description": "Translation for researcher.medium"
+  },
+  "researcher_hard": {
+    "message": "Difícil",
+    "description": "Translation for researcher.hard"
+  },
+  "researcher_default_prompt": {
+    "message": "Prompt Predeterminado",
+    "description": "Translation for researcher.default_prompt"
+  },
+  "researcher_briefing": {
+    "message": "Documento de Resumen",
+    "description": "Translation for researcher.briefing"
+  },
+  "researcher_study_guide": {
+    "message": "Guía de Estudio",
+    "description": "Translation for researcher.study_guide"
+  },
+  "researcher_flashcards": {
+    "message": "Flashcards",
+    "description": "Translation for researcher.flashcards"
+  },
+  "researcher_slide_deck": {
+    "message": "Presentación",
+    "description": "Translation for researcher.slide_deck"
+  },
+  "researcher_infographic": {
+    "message": "Infografía",
+    "description": "Translation for researcher.infographic"
+  },
+  "researcher_quiz": {
+    "message": "Cuestionario",
+    "description": "Translation for researcher.quiz"
+  },
+  "researcher_mindmap": {
+    "message": "Mapa Mental",
+    "description": "Translation for researcher.mindmap"
+  },
+  "researcher_length_short": {
+    "message": "Corto (~5 min)",
+    "description": "Translation for researcher.length_short"
+  },
+  "researcher_length_standard": {
+    "message": "Estándar (~10 min)",
+    "description": "Translation for researcher.length_standard"
+  },
+  "researcher_length_indepth": {
+    "message": "Profundo (~15 min)",
+    "description": "Translation for researcher.length_indepth"
+  },
+  "researcher_style_deep_dive": {
+    "message": "Inmersión Profunda",
+    "description": "Translation for researcher.style_deep_dive"
+  },
+  "researcher_style_brief": {
+    "message": "Resumen",
+    "description": "Translation for researcher.style_brief"
+  },
+  "researcher_style_critique": {
+    "message": "Crítica",
+    "description": "Translation for researcher.style_critique"
+  },
+  "researcher_style_debate": {
+    "message": "Debate",
+    "description": "Translation for researcher.style_debate"
+  },
+  "onboarding_welcome": {
+    "message": "Bienvenido a Kortex",
+    "description": "Translation for onboarding.welcome"
+  },
+  "onboarding_getting_started": {
+    "message": "Empecemos con algunos consejos rápidos.",
+    "description": "Translation for onboarding.getting_started"
+  },
+  "onboarding_next": {
+    "message": "Siguiente",
+    "description": "Translation for onboarding.next"
+  },
+  "onboarding_skip": {
+    "message": "Omitir",
+    "description": "Translation for onboarding.skip"
+  },
+  "onboarding_finish": {
+    "message": "Finalizar",
+    "description": "Translation for onboarding.finish"
+  },
+  "tooltip_collapse_sidebar": {
+    "message": "Colapsar Barra Lateral",
+    "description": "Translation for tooltip.collapse_sidebar"
+  },
+  "tooltip_expand_sidebar": {
+    "message": "Expandir Barra Lateral",
+    "description": "Translation for tooltip.expand_sidebar"
+  },
+  "tooltip_add_collection": {
+    "message": "Añadir Colección",
+    "description": "Translation for tooltip.add_collection"
+  },
+  "tooltip_add_podcast": {
+    "message": "Añadir Podcast",
+    "description": "Translation for tooltip.add_podcast"
+  },
+  "tooltip_favorite": {
+    "message": "Guardar en Favoritos",
+    "description": "Translation for tooltip.favorite"
+  },
+  "tooltip_unfavorite": {
+    "message": "Eliminar de Favoritos",
+    "description": "Translation for tooltip.unfavorite"
+  },
+  "tooltip_download_sources": {
+    "message": "Descargar fuentes",
+    "description": "Translation for tooltip.download_sources"
+  },
+  "tooltip_more_actions": {
+    "message": "Más acciones",
+    "description": "Translation for tooltip.more_actions"
+  },
+  "automation_upsell_title": {
+    "message": "Automatiza Tu Flujo de Trabajo de Conocimiento",
+    "description": "Translation for automation.upsell_title"
+  },
+  "automation_upsell_desc": {
+    "message": "Deja de organizar manualmente. Con las Reglas de Automatización, puedes ordenar notebooks automáticamente en colecciones, enrutar enlaces web a notebooks específicos y construir pipelines de audio potentes automáticamente.",
+    "description": "Translation for automation.upsell_desc"
+  },
+  "automation_smart_sort_title": {
+    "message": "Ordenamiento Inteligente",
+    "description": "Translation for automation.smart_sort_title"
+  },
+  "automation_smart_sort_desc": {
+    "message": "Organiza notebooks automáticamente en colecciones al instante basándote en sus etiquetas (ej. #biología → Ciencia).",
+    "description": "Translation for automation.smart_sort_desc"
+  },
+  "automation_auto_researcher_title": {
+    "message": "Auto-Investigador",
+    "description": "Translation for automation.auto_researcher_title"
+  },
+  "automation_auto_researcher_desc": {
+    "message": "Activa agentes de investigación de IA para generar Documentos de Resumen y Guías de Estudio tan pronto como crees un notebook.",
+    "description": "Translation for automation.auto_researcher_desc"
+  },
+  "automation_podcast_pipelines_title": {
+    "message": "Pipelines de Podcast",
+    "description": "Translation for automation.podcast_pipelines_title"
+  },
+  "automation_podcast_pipelines_desc": {
+    "message": "Crea un feed de podcast personal. Los nuevos Resúmenes de Audio se sincronizan automáticamente para escuchar sobre la marcha.",
+    "description": "Translation for automation.podcast_pipelines_desc"
+  },
+  "automation_domain_router_title": {
+    "message": "Enrutador de Dominios",
+    "description": "Translation for automation.domain_router_title"
+  },
+  "automation_domain_router_desc": {
+    "message": "Enruta automáticamente los enlaces guardados a notebooks específicos basándote en su sitio web (ej. YouTube → Ver Más Tarde).",
+    "description": "Translation for automation.domain_router_desc"
+  },
+  "automation_escalator_title": {
+    "message": "La Escalera",
+    "description": "Translation for automation.escalator_title"
+  },
+  "automation_escalator_desc": {
+    "message": "Crea cadenas de etiquetas. Añadir una etiqueta (ej. #urgente) puede activar automáticamente otras etiquetas (ej. #pendiente).",
+    "description": "Translation for automation.escalator_desc"
+  },
+  "automation_template_engine_title": {
+    "message": "Motor de Plantillas",
+    "description": "Translation for automation.template_engine_title"
+  },
+  "automation_template_engine_desc": {
+    "message": "Aplica automáticamente plantillas de notas personalizadas o bibliotecas de prompts cuando etiquetes un notebook.",
+    "description": "Translation for automation.template_engine_desc"
+  },
+  "automation_cleaner_title": {
+    "message": "El Limpiador",
+    "description": "Translation for automation.cleaner_title"
+  },
+  "automation_cleaner_desc": {
+    "message": "Mantén tu espacio de trabajo ordenado. Archiva automáticamente notebooks o elimina episodios después de que termines de escucharlos.",
+    "description": "Translation for automation.cleaner_desc"
+  },
+  "automation_audio_generator_title": {
+    "message": "Generador de Audio",
+    "description": "Translation for automation.audio_generator_title"
+  },
+  "automation_audio_generator_desc": {
+    "message": "Genera automáticamente Resúmenes de Audio cuando un notebook coincida con criterios específicos (ej. etiqueta #podcast).",
+    "description": "Translation for automation.audio_generator_desc"
+  },
+  "automation_podcast_curator_title": {
+    "message": "Curador de Podcasts",
+    "description": "Translation for automation.podcast_curator_title"
+  },
+  "automation_podcast_curator_desc": {
+    "message": "Añade automáticamente notebooks a playlists de podcasts específicos basándote en etiquetas.",
+    "description": "Translation for automation.podcast_curator_desc"
+  },
+  "account_error_loading": {
+    "message": "Error al cargar",
+    "description": "Translation for account.error_loading"
+  },
+  "audio_add_to_podcast": {
+    "message": "Añadir a Podcast",
+    "description": "Translation for audio.add_to_podcast"
+  },
+  "audio_delete": {
+    "message": "Eliminar",
+    "description": "Translation for audio.delete"
+  },
+  "audio_download": {
+    "message": "Descargar",
+    "description": "Translation for audio.download"
+  },
+  "automation_action_add_note": {
+    "message": "Añadir nota",
+    "description": "Translation for automation.action.add_note"
+  },
+  "automation_action_add_note_desc": {
+    "message": "Crear una nota desde una plantilla",
+    "description": "Translation for automation.action.add_note_desc"
+  },
+  "automation_action_add_tag": {
+    "message": "Añadir etiqueta",
+    "description": "Translation for automation.action.add_tag"
+  },
+  "automation_action_add_tag_desc": {
+    "message": "Aplicar una etiqueta al notebook",
+    "description": "Translation for automation.action.add_tag_desc"
+  },
+  "automation_action_archive": {
+    "message": "Archivar notebook",
+    "description": "Translation for automation.action.archive"
+  },
+  "automation_action_archive_desc": {
+    "message": "Archivar el notebook",
+    "description": "Translation for automation.action.archive_desc"
+  },
+  "automation_action_artifact_prompt": {
+    "message": "Prompt Personalizado",
+    "description": "Translation for automation.action.artifact_prompt"
+  },
+  "automation_action_artifact_prompt_placeholder": {
+    "message": "Introduce instrucciones personalizadas para la generación (opcional)...",
+    "description": "Translation for automation.action.artifact_prompt_placeholder"
+  },
+  "automation_action_artifact_type": {
+    "message": "Tipo de Artefacto",
+    "description": "Translation for automation.action.artifact_type"
+  },
+  "automation_action_audio_length": {
+    "message": "Duración del Audio",
+    "description": "Translation for automation.action.audio_length"
+  },
+  "automation_action_audio_prompt": {
+    "message": "Prompt Personalizado",
+    "description": "Translation for automation.action.audio_prompt"
+  },
+  "automation_action_audio_prompt_placeholder": {
+    "message": "Introduce instrucciones personalizadas para el audio (opcional)...",
+    "description": "Translation for automation.action.audio_prompt_placeholder"
+  },
+  "automation_action_audio_style": {
+    "message": "Estilo de Audio",
+    "description": "Translation for automation.action.audio_style"
+  },
+  "automation_action_delete_sources": {
+    "message": "Eliminar fuentes",
+    "description": "Translation for automation.action.delete_sources"
+  },
+  "automation_action_delete_sources_desc": {
+    "message": "Eliminar todas las fuentes del notebook",
+    "description": "Translation for automation.action.delete_sources_desc"
+  },
+  "automation_action_generate_artifact": {
+    "message": "Generar artefacto",
+    "description": "Translation for automation.action.generate_artifact"
+  },
+  "automation_action_generate_artifact_desc": {
+    "message": "Crear un resumen, guía de estudio, flashcards, etc.",
+    "description": "Translation for automation.action.generate_artifact_desc"
+  },
+  "automation_action_generate_audio": {
+    "message": "Generar audio",
+    "description": "Translation for automation.action.generate_audio"
+  },
+  "automation_action_generate_audio_desc": {
+    "message": "Crear un resumen de audio",
+    "description": "Translation for automation.action.generate_audio_desc"
+  },
+  "automation_action_move_to_collection": {
+    "message": "Mover a colección",
+    "description": "Translation for automation.action.move_to_collection"
+  },
+  "automation_action_move_to_collection_desc": {
+    "message": "Mover el notebook a una colección específica",
+    "description": "Translation for automation.action.move_to_collection_desc"
+  },
+  "automation_action_remove_tag": {
+    "message": "Eliminar etiqueta",
+    "description": "Translation for automation.action.remove_tag"
+  },
+  "automation_action_remove_tag_desc": {
+    "message": "Eliminar una etiqueta del notebook",
+    "description": "Translation for automation.action.remove_tag_desc"
+  },
+  "automation_action_select_collection": {
+    "message": "Seleccionar Colección",
+    "description": "Translation for automation.action.select_collection"
+  },
+  "automation_action_select_podcast": {
+    "message": "Seleccionar Podcast",
+    "description": "Translation for automation.action.select_podcast"
+  },
+  "automation_action_select_tag": {
+    "message": "Seleccionar Etiqueta",
+    "description": "Translation for automation.action.select_tag"
+  },
+  "automation_action_send_to_podcast": {
+    "message": "Enviar a podcast",
+    "description": "Translation for automation.action.send_to_podcast"
+  },
+  "automation_action_send_to_podcast_desc": {
+    "message": "Añadir audio a un feed de podcast",
+    "description": "Translation for automation.action.send_to_podcast_desc"
+  },
+  "automation_card_config": {
+    "message": "Configuración",
+    "description": "Translation for automation.card.config"
+  },
+  "automation_card_configure": {
+    "message": "Configurar",
+    "description": "Translation for automation.card.configure"
+  },
+  "automation_card_delete": {
+    "message": "Eliminar",
+    "description": "Translation for automation.card.delete"
+  },
+  "automation_card_edit": {
+    "message": "Editar",
+    "description": "Translation for automation.card.edit"
+  },
+  "automation_card_enabled": {
+    "message": "Habilitado",
+    "description": "Translation for automation.card.enabled"
+  },
+  "automation_card_disabled": {
+    "message": "Deshabilitado",
+    "description": "Translation for automation.card.disabled"
+  },
+  "automation_card_run": {
+    "message": "Ejecutar",
+    "description": "Translation for automation.card.run"
+  },
+  "bulk_import_clear": {
+    "message": "Limpiar",
+    "description": "Translation for bulk_import.clear"
+  },
+  "bulk_import_close": {
+    "message": "Cerrar",
+    "description": "Translation for bulk_import.close"
+  },
+  "bulk_import_crawl_max_depth": {
+    "message": "Profundidad máxima de rastreo",
+    "description": "Translation for bulk_import.crawl_max_depth"
+  },
+  "bulk_import_crawl_same_domain": {
+    "message": "Mismo dominio solo",
+    "description": "Translation for bulk_import.crawl_same_domain"
+  },
+  "bulk_import_csv_parse_error": {
+    "message": "Error al analizar CSV",
+    "description": "Translation for bulk_import.csv_parse_error"
+  },
+  "bulk_import_drag_drop": {
+    "message": "Arrastra y suelta archivos aquí",
+    "description": "Translation for bulk_import.drag_drop"
+  },
+  "bulk_import_error_no_links": {
+    "message": "No se encontraron enlaces válidos",
+    "description": "Translation for bulk_import.error.no_links"
+  },
+  "bulk_import_error_no_notebook": {
+    "message": "Por favor selecciona un notebook",
+    "description": "Translation for bulk_import.error.no_notebook"
+  },
+  "bulk_import_filter_by_type": {
+    "message": "Filtrar por tipo",
+    "description": "Translation for bulk_import.filter_by_type"
+  },
+  "bulk_import_import_from": {
+    "message": "Importar desde",
+    "description": "Translation for bulk_import.import_from"
+  },
+  "bulk_import_importing": {
+    "message": "Importando...",
+    "description": "Translation for bulk_import.importing"
+  },
+  "bulk_import_links_added": {
+    "message": "Enlaces añadidos a la cola",
+    "description": "Translation for bulk_import.links_added"
+  },
+  "bulk_import_processing": {
+    "message": "Procesando...",
+    "description": "Translation for bulk_import.processing"
+  },
+  "bulk_import_rss_entries_found": {
+    "message": "Entradas encontradas",
+    "description": "Translation for bulk_import.rss.entries_found"
+  },
+  "bulk_import_rss_no_entries": {
+    "message": "No se encontraron entradas",
+    "description": "Translation for bulk_import.rss.no_entries"
+  },
+  "bulk_import_select_notebook_first": {
+    "message": "Selecciona un notebook primero",
+    "description": "Translation for bulk_import.select_notebook_first"
+  },
+  "bulk_import_success": {
+    "message": "Importación exitosa",
+    "description": "Translation for bulk_import.success"
+  },
+  "bulk_import_tabs_no_tabs": {
+    "message": "No hay pestañas disponibles",
+    "description": "Translation for bulk_import.tabs.no_tabs"
+  },
+  "bulk_import_tabs_select_tabs": {
+    "message": "Selecciona pestañas para importar",
+    "description": "Translation for bulk_import.tabs.select_tabs"
+  },
+  "collections_add_notebook": {
+    "message": "Añadir Notebook",
+    "description": "Translation for collections.add_notebook"
+  },
+  "collections_all_collections": {
+    "message": "Todas las Colecciones",
+    "description": "Translation for collections.all_collections"
+  },
+  "collections_create": {
+    "message": "Crear Colección",
+    "description": "Translation for collections.create"
+  },
+  "collections_create_description": {
+    "message": "Crea una nueva colección para organizar tus notebooks",
+    "description": "Translation for collections.create_description"
+  },
+  "collections_delete_confirm": {
+    "message": "¿Estás seguro de que quieres eliminar esta colección?",
+    "description": "Translation for collections.delete_confirm"
+  },
+  "collections_edit": {
+    "message": "Editar Colección",
+    "description": "Translation for collections.edit"
+  },
+  "collections_empty": {
+    "message": "No hay colecciones",
+    "description": "Translation for collections.empty"
+  },
+  "collections_name": {
+    "message": "Nombre de la Colección",
+    "description": "Translation for collections.name"
+  },
+  "collections_name_placeholder": {
+    "message": "Mi Colección",
+    "description": "Translation for collections.name_placeholder"
+  },
+  "collections_new_collection": {
+    "message": "Nueva Colección",
+    "description": "Translation for collections.new_collection"
+  },
+  "collections_no_collections": {
+    "message": "No se encontraron colecciones",
+    "description": "Translation for collections.no_collections"
+  },
+  "collections_no_notebooks": {
+    "message": "Esta colección está vacía",
+    "description": "Translation for collections.no_notebooks"
+  },
+  "collections_notebook_added": {
+    "message": "Notebook añadido a la colección",
+    "description": "Translation for collections.notebook_added"
+  },
+  "collections_notebook_removed": {
+    "message": "Notebook eliminado de la colección",
+    "description": "Translation for collections.notebook_removed"
+  },
+  "collections_notebooks_count": {
+    "message": "{{count}} notebooks",
+    "description": "Translation for collections.notebooks_count"
+  },
+  "collections_remove_notebook": {
+    "message": "Eliminar Notebook",
+    "description": "Translation for collections.remove_notebook"
+  },
+  "collections_rename": {
+    "message": "Renombrar Colección",
+    "description": "Translation for collections.rename"
+  },
+  "dashboard_recent_activity": {
+    "message": "Actividad Reciente",
+    "description": "Translation for dashboard.recent_activity"
+  },
+  "dashboard_recent_notebooks": {
+    "message": "Notebooks Recientes",
+    "description": "Translation for dashboard.recent_notebooks"
+  },
+  "dashboard_quick_actions": {
+    "message": "Acciones Rápidas",
+    "description": "Translation for dashboard.quick_actions"
+  },
+  "dashboard_stats": {
+    "message": "Estadísticas",
+    "description": "Translation for dashboard.stats"
+  },
+  "dashboard_total_notebooks": {
+    "message": "Total de Notebooks",
+    "description": "Translation for dashboard.total_notebooks"
+  },
+  "dashboard_total_sources": {
+    "message": "Total de Fuentes",
+    "description": "Translation for dashboard.total_sources"
+  },
+  "dashboard_total_artifacts": {
+    "message": "Total de Artefactos",
+    "description": "Translation for dashboard.total_artifacts"
+  },
+  "export_format": {
+    "message": "Formato de Exportación",
+    "description": "Translation for export.format"
+  },
+  "export_markdown": {
+    "message": "Markdown",
+    "description": "Translation for export.markdown"
+  },
+  "export_pdf": {
+    "message": "PDF",
+    "description": "Translation for export.pdf"
+  },
+  "export_text": {
+    "message": "Texto",
+    "description": "Translation for export.text"
+  },
+  "export_include_sources": {
+    "message": "Incluir fuentes",
+    "description": "Translation for export.include_sources"
+  },
+  "export_include_notes": {
+    "message": "Incluir notas",
+    "description": "Translation for export.include_notes"
+  },
+  "export_options": {
+    "message": "Opciones de Exportación",
+    "description": "Translation for export.options"
+  },
+  "export_start": {
+    "message": "Exportar",
+    "description": "Translation for export.start"
+  },
+  "export_title": {
+    "message": "Exportar Notebook",
+    "description": "Translation for export.title"
+  },
+  "favorites_add": {
+    "message": "Añadir a Favoritos",
+    "description": "Translation for favorites.add"
+  },
+  "favorites_empty": {
+    "message": "No hay favoritos aún",
+    "description": "Translation for favorites.empty"
+  },
+  "favorites_remove": {
+    "message": "Eliminar de Favoritos",
+    "description": "Translation for favorites.remove"
+  },
+  "favorites_title": {
+    "message": "Tus Favoritos",
+    "description": "Translation for favorites.title"
+  },
+  "filters_active": {
+    "message": "Filtros activos",
+    "description": "Translation for filters.active"
+  },
+  "filters_clear_all": {
+    "message": "Limpiar todos",
+    "description": "Translation for filters.clear_all"
+  },
+  "filters_no_results": {
+    "message": "No se encontraron resultados con estos filtros",
+    "description": "Translation for filters.no_results"
+  },
+  "help_contact": {
+    "message": "Contactar Soporte",
+    "description": "Translation for help.contact"
+  },
+  "help_documentation": {
+    "message": "Documentación",
+    "description": "Translation for help.documentation"
+  },
+  "help_faq": {
+    "message": "Preguntas Frecuentes",
+    "description": "Translation for help.faq"
+  },
+  "help_feedback": {
+    "message": "Enviar Comentarios",
+    "description": "Translation for help.feedback"
+  },
+  "help_title": {
+    "message": "Ayuda",
+    "description": "Translation for help.title"
+  },
+  "import_from_file": {
+    "message": "Importar desde archivo",
+    "description": "Translation for import.from_file"
+  },
+  "import_from_url": {
+    "message": "Importar desde URL",
+    "description": "Translation for import.from_url"
+  },
+  "import_options": {
+    "message": "Opciones de Importación",
+    "description": "Translation for import.options"
+  },
+  "import_success": {
+    "message": "Importación exitosa",
+    "description": "Translation for import.success"
+  },
+  "import_title": {
+    "message": "Importar",
+    "description": "Translation for import.title"
+  },
+  "notes_add": {
+    "message": "Añadir Nota",
+    "description": "Translation for notes.add"
+  },
+  "notes_create": {
+    "message": "Crear Nota",
+    "description": "Translation for notes.create"
+  },
+  "notes_delete": {
+    "message": "Eliminar Nota",
+    "description": "Translation for notes.delete"
+  },
+  "notes_delete_confirm": {
+    "message": "¿Estás seguro de que quieres eliminar esta nota?",
+    "description": "Translation for notes.delete_confirm"
+  },
+  "notes_edit": {
+    "message": "Editar Nota",
+    "description": "Translation for notes.edit"
+  },
+  "notes_empty": {
+    "message": "No hay notas aún",
+    "description": "Translation for notes.empty"
+  },
+  "notes_no_notes": {
+    "message": "Este notebook no tiene notas",
+    "description": "Translation for notes.no_notes"
+  },
+  "notes_placeholder": {
+    "message": "Escribe tu nota aquí...",
+    "description": "Translation for notes.placeholder"
+  },
+  "notes_save": {
+    "message": "Guardar Nota",
+    "description": "Translation for notes.save"
+  },
+  "notes_title": {
+    "message": "Notas",
+    "description": "Translation for notes.title"
+  },
+  "notes_untitled": {
+    "message": "Nota sin título",
+    "description": "Translation for notes.untitled"
+  },
+  "pricing_basic": {
+    "message": "Básico",
+    "description": "Translation for pricing.basic"
+  },
+  "pricing_basic_description": {
+    "message": "Para usuarios individuales",
+    "description": "Translation for pricing.basic_description"
+  },
+  "pricing_current_plan": {
+    "message": "Plan Actual",
+    "description": "Translation for pricing.current_plan"
+  },
+  "pricing_features": {
+    "message": "Características",
+    "description": "Translation for pricing.features"
+  },
+  "pricing_lifetime": {
+    "message": "De por Vida",
+    "description": "Translation for pricing.lifetime"
+  },
+  "pricing_lifetime_description": {
+    "message": "Acceso permanente",
+    "description": "Translation for pricing.lifetime_description"
+  },
+  "pricing_monthly": {
+    "message": "Mensual",
+    "description": "Translation for pricing.monthly"
+  },
+  "pricing_popular": {
+    "message": "Más Popular",
+    "description": "Translation for pricing.popular"
+  },
+  "pricing_pro": {
+    "message": "Pro",
+    "description": "Translation for pricing.pro"
+  },
+  "pricing_pro_description": {
+    "message": "Para profesionales",
+    "description": "Translation for pricing.pro_description"
+  },
+  "pricing_upgrade": {
+    "message": "Actualizar",
+    "description": "Translation for pricing.upgrade"
+  },
+  "pricing_yearly": {
+    "message": "Anual",
+    "description": "Translation for pricing.yearly"
+  },
+  "profile_change_password": {
+    "message": "Cambiar Contraseña",
+    "description": "Translation for profile.change_password"
+  },
+  "profile_delete_account": {
+    "message": "Eliminar Cuenta",
+    "description": "Translation for profile.delete_account"
+  },
+  "profile_delete_confirm": {
+    "message": "¿Estás seguro? Esta acción no se puede deshacer.",
+    "description": "Translation for profile.delete_confirm"
+  },
+  "profile_email": {
+    "message": "Correo Electrónico",
+    "description": "Translation for profile.email"
+  },
+  "profile_language": {
+    "message": "Idioma",
+    "description": "Translation for profile.language"
+  },
+  "profile_name": {
+    "message": "Nombre",
+    "description": "Translation for profile.name"
+  },
+  "profile_notifications": {
+    "message": "Notificaciones",
+    "description": "Translation for profile.notifications"
+  },
+  "profile_password": {
+    "message": "Contraseña",
+    "description": "Translation for profile.password"
+  },
+  "profile_save_changes": {
+    "message": "Guardar Cambios",
+    "description": "Translation for profile.save_changes"
+  },
+  "profile_settings": {
+    "message": "Configuración de Perfil",
+    "description": "Translation for profile.settings"
+  },
+  "profile_title": {
+    "message": "Perfil",
+    "description": "Translation for profile.title"
+  },
+  "profile_update_email": {
+    "message": "Actualizar Correo",
+    "description": "Translation for profile.update_email"
+  },
+  "profile_update_name": {
+    "message": "Actualizar Nombre",
+    "description": "Translation for profile.update_name"
+  },
+  "search_advanced": {
+    "message": "Búsqueda Avanzada",
+    "description": "Translation for search.advanced"
+  },
+  "search_clear": {
+    "message": "Limpiar búsqueda",
+    "description": "Translation for search.clear"
+  },
+  "search_filters": {
+    "message": "Filtros",
+    "description": "Translation for search.filters"
+  },
+  "search_in_collections": {
+    "message": "Buscar en colecciones",
+    "description": "Translation for search.in_collections"
+  },
+  "search_in_notebooks": {
+    "message": "Buscar en notebooks",
+    "description": "Translation for search.in_notebooks"
+  },
+  "search_in_sources": {
+    "message": "Buscar en fuentes",
+    "description": "Translation for search.in_sources"
+  },
+  "search_recent": {
+    "message": "Búsquedas recientes",
+    "description": "Translation for search.recent"
+  },
+  "search_results": {
+    "message": "Resultados",
+    "description": "Translation for search.results"
+  },
+  "search_suggestions": {
+    "message": "Sugerencias",
+    "description": "Translation for search.suggestions"
+  },
+  "search_type_to_search": {
+    "message": "Escribe para buscar...",
+    "description": "Translation for search.type_to_search"
+  },
+  "settings_account": {
+    "message": "Cuenta",
+    "description": "Translation for settings.account"
+  },
+  "settings_advanced": {
+    "message": "Avanzado",
+    "description": "Translation for settings.advanced"
+  },
+  "settings_appearance": {
+    "message": "Apariencia",
+    "description": "Translation for settings.appearance"
+  },
+  "settings_auto_save": {
+    "message": "Guardado automático",
+    "description": "Translation for settings.auto_save"
+  },
+  "settings_backup": {
+    "message": "Copia de seguridad",
+    "description": "Translation for settings.backup"
+  },
+  "settings_danger_zone": {
+    "message": "Zona de Peligro",
+    "description": "Translation for settings.danger_zone"
+  },
+  "settings_dark_mode": {
+    "message": "Modo oscuro",
+    "description": "Translation for settings.dark_mode"
+  },
+  "settings_data_export": {
+    "message": "Exportar datos",
+    "description": "Translation for settings.data_export"
+  },
+  "settings_export_data": {
+    "message": "Exportar mis datos",
+    "description": "Translation for settings.export_data"
+  },
+  "settings_general": {
+    "message": "General",
+    "description": "Translation for settings.general"
+  },
+  "settings_language": {
+    "message": "Idioma",
+    "description": "Translation for settings.language"
+  },
+  "settings_light_mode": {
+    "message": "Modo claro",
+    "description": "Translation for settings.light_mode"
+  },
+  "settings_notifications": {
+    "message": "Notificaciones",
+    "description": "Translation for settings.notifications"
+  },
+  "settings_privacy": {
+    "message": "Privacidad",
+    "description": "Translation for settings.privacy"
+  },
+  "settings_save": {
+    "message": "Guardar configuración",
+    "description": "Translation for settings.save"
+  },
+  "settings_saved": {
+    "message": "Configuración guardada",
+    "description": "Translation for settings.saved"
+  },
+  "settings_security": {
+    "message": "Seguridad",
+    "description": "Translation for settings.security"
+  },
+  "settings_sync": {
+    "message": "Sincronización",
+    "description": "Translation for settings.sync"
+  },
+  "settings_theme": {
+    "message": "Tema",
+    "description": "Translation for settings.theme"
+  },
+  "settings_title": {
+    "message": "Configuración",
+    "description": "Translation for settings.title"
+  },
+  "sources_add": {
+    "message": "Añadir Fuente",
+    "description": "Translation for sources.add"
+  },
+  "sources_added": {
+    "message": "Fuente añadida",
+    "description": "Translation for sources.added"
+  },
+  "sources_all_sources": {
+    "message": "Todas las Fuentes",
+    "description": "Translation for sources.all_sources"
+  },
+  "sources_count": {
+    "message": "{{count}} fuentes",
+    "description": "Translation for sources.count"
+  },
+  "sources_delete_confirm": {
+    "message": "¿Eliminar esta fuente?",
+    "description": "Translation for sources.delete_confirm"
+  },
+  "sources_duplicate": {
+    "message": "Duplicar fuente",
+    "description": "Translation for sources.duplicate"
+  },
+  "sources_edit": {
+    "message": "Editar Fuente",
+    "description": "Translation for sources.edit"
+  },
+  "sources_import": {
+    "message": "Importar Fuentes",
+    "description": "Translation for sources.import"
+  },
+  "sources_no_description": {
+    "message": "Sin descripción",
+    "description": "Translation for sources.no_description"
+  },
+  "sources_processing": {
+    "message": "Procesando fuente...",
+    "description": "Translation for sources.processing"
+  },
+  "sources_remove": {
+    "message": "Eliminar Fuente",
+    "description": "Translation for sources.remove"
+  },
+  "sources_select_all": {
+    "message": "Seleccionar todas",
+    "description": "Translation for sources.select_all"
+  },
+  "sources_title": {
+    "message": "Fuentes",
+    "description": "Translation for sources.title"
+  },
+  "sources_type_article": {
+    "message": "Artículo",
+    "description": "Translation for sources.type_article"
+  },
+  "sources_type_book": {
+    "message": "Libro",
+    "description": "Translation for sources.type_book"
+  },
+  "sources_type_document": {
+    "message": "Documento",
+    "description": "Translation for sources.type_document"
+  },
+  "sources_type_image": {
+    "message": "Imagen",
+    "description": "Translation for sources.type_image"
+  },
+  "sources_type_pdf": {
+    "message": "PDF",
+    "description": "Translation for sources.type_pdf"
+  },
+  "sources_type_video": {
+    "message": "Video",
+    "description": "Translation for sources.type_video"
+  },
+  "sources_type_webpage": {
+    "message": "Página Web",
+    "description": "Translation for sources.type_webpage"
+  },
+  "sources_upload": {
+    "message": "Subir Fuente",
+    "description": "Translation for sources.upload"
+  },
+  "sources_uploading": {
+    "message": "Subiendo...",
+    "description": "Translation for sources.uploading"
+  },
+  "sync_conflict": {
+    "message": "Conflicto de sincronización",
+    "description": "Translation for sync.conflict"
+  },
+  "sync_failed": {
+    "message": "Error de sincronización",
+    "description": "Translation for sync.failed"
+  },
+  "sync_in_progress": {
+    "message": "Sincronizando...",
+    "description": "Translation for sync.in_progress"
+  },
+  "sync_last_sync": {
+    "message": "Última sincronización",
+    "description": "Translation for sync.last_sync"
+  },
+  "sync_now": {
+    "message": "Sincronizar ahora",
+    "description": "Translation for sync.now"
+  },
+  "sync_success": {
+    "message": "Sincronización exitosa",
+    "description": "Translation for sync.success"
+  },
+  "tags_add": {
+    "message": "Añadir Etiqueta",
+    "description": "Translation for tags.add"
+  },
+  "tags_all_tags": {
+    "message": "Todas las Etiquetas",
+    "description": "Translation for tags.all_tags"
+  },
+  "tags_color": {
+    "message": "Color de etiqueta",
+    "description": "Translation for tags.color"
+  },
+  "tags_create": {
+    "message": "Crear Etiqueta",
+    "description": "Translation for tags.create"
+  },
+  "tags_delete": {
+    "message": "Eliminar Etiqueta",
+    "description": "Translation for tags.delete"
+  },
+  "tags_delete_confirm": {
+    "message": "¿Eliminar esta etiqueta?",
+    "description": "Translation for tags.delete_confirm"
+  },
+  "tags_edit": {
+    "message": "Editar Etiqueta",
+    "description": "Translation for tags.edit"
+  },
+  "tags_empty": {
+    "message": "No hay etiquetas",
+    "description": "Translation for tags.empty"
+  },
+  "tags_name": {
+    "message": "Nombre de etiqueta",
+    "description": "Translation for tags.name"
+  },
+  "tags_no_tags": {
+    "message": "Sin etiquetas",
+    "description": "Translation for tags.no_tags"
+  },
+  "tags_remove": {
+    "message": "Eliminar etiqueta",
+    "description": "Translation for tags.remove"
+  },
+  "tags_rename": {
+    "message": "Renombrar etiqueta",
+    "description": "Translation for tags.rename"
+  },
+  "time_ago": {
+    "message": "hace",
+    "description": "Translation for time.ago"
+  },
+  "time_just_now": {
+    "message": "justo ahora",
+    "description": "Translation for time.just_now"
+  },
+  "time_minutes": {
+    "message": "minutos",
+    "description": "Translation for time.minutes"
+  },
+  "time_hours": {
+    "message": "horas",
+    "description": "Translation for time.hours"
+  },
+  "time_days": {
+    "message": "días",
+    "description": "Translation for time.days"
+  },
+  "time_weeks": {
+    "message": "semanas",
+    "description": "Translation for time.weeks"
+  },
+  "time_months": {
+    "message": "meses",
+    "description": "Translation for time.months"
+  },
+  "upload_drag_drop": {
+    "message": "Arrastra archivos aquí",
+    "description": "Translation for upload.drag_drop"
+  },
+  "upload_error": {
+    "message": "Error al subir",
+    "description": "Translation for upload.error"
+  },
+  "upload_max_size": {
+    "message": "Tamaño máximo",
+    "description": "Translation for upload.max_size"
+  },
+  "upload_progress": {
+    "message": "Subiendo...",
+    "description": "Translation for upload.progress"
+  },
+  "upload_select_file": {
+    "message": "Seleccionar archivo",
+    "description": "Translation for upload.select_file"
+  },
+  "upload_success": {
+    "message": "Subida exitosa",
+    "description": "Translation for upload.success"
+  },
+  "welcome_description": {
+    "message": "Kortex te ayuda a organizar y gestionar tus notebooks de NotebookLM de forma eficiente.",
+    "description": "Translation for welcome.description"
+  },
+  "welcome_get_started": {
+    "message": "Comenzar",
+    "description": "Translation for welcome.get_started"
+  },
+  "welcome_skip": {
+    "message": "Saltar tour",
+    "description": "Translation for welcome.skip"
+  },
+  "welcome_slide1": {
+    "message": "Organiza tus notebooks en colecciones",
+    "description": "Translation for welcome.slide1"
+  },
+  "welcome_slide2": {
+    "message": "Importa fuentes masivamente",
+    "description": "Translation for welcome.slide2"
+  },
+  "welcome_slide3": {
+    "message": "Genera resúmenes de audio",
+    "description": "Translation for welcome.slide3"
+  },
+  "welcome_slide4": {
+    "message": "Automatiza tu flujo de trabajo",
+    "description": "Translation for welcome.slide4"
+  },
+  "welcome_title": {
+    "message": "Bienvenido a Kortex",
+    "description": "Translation for welcome.title"
+  },
+  "wizard_back": {
+    "message": "Atrás",
+    "description": "Translation for wizard.back"
+  },
+  "wizard_cancel": {
+    "message": "Cancelar",
+    "description": "Translation for wizard.cancel"
+  },
+  "wizard_complete": {
+    "message": "Completar",
+    "description": "Translation for wizard.complete"
+  },
+  "wizard_next": {
+    "message": "Siguiente",
+    "description": "Translation for wizard.next"
+  },
+  "wizard_skip": {
+    "message": "Omitir",
+    "description": "Translation for wizard.skip"
+  },
+  "wizard_step": {
+    "message": "Paso",
+    "description": "Translation for wizard.step"
+  },
+  "wizard_title": {
+    "message": "Asistente",
+    "description": "Translation for wizard.title"
+  },
+  "workspace_create": {
+    "message": "Crear Espacio de Trabajo",
+    "description": "Translation for workspace.create"
+  },
+  "workspace_delete": {
+    "message": "Eliminar Espacio de Trabajo",
+    "description": "Translation for workspace.delete"
+  },
+  "workspace_name": {
+    "message": "Nombre del Espacio de Trabajo",
+    "description": "Translation for workspace.name"
+  },
+  "workspace_select": {
+    "message": "Seleccionar Espacio de Trabajo",
+    "description": "Translation for workspace.select"
+  },
+  "workspace_switch": {
+    "message": "Cambiar Espacio de Trabajo",
+    "description": "Translation for workspace.switch"
+  },
+  "automation_subtitle": {
+    "message": "Manage all automation rules in one place.",
+    "description": "[NEEDS TRANSLATION] Translation for automation.subtitle"
+  },
+  "automation_smart_sort": {
+    "message": "Smart Sort",
+    "description": "[NEEDS TRANSLATION] Translation for automation.smart_sort"
+  },
+  "automation_escalator": {
+    "message": "The Escalator (Tag Stacking)",
+    "description": "[NEEDS TRANSLATION] Translation for automation.escalator"
+  },
+  "automation_pipeline": {
+    "message": "Collection → Podcast Pipeline",
+    "description": "[NEEDS TRANSLATION] Translation for automation.pipeline"
+  },
+  "automation_pipeline_desc": {
+    "message": "Automatically push newly generated audio overviews from a collection to a podcast.",
+    "description": "[NEEDS TRANSLATION] Translation for automation.pipeline_desc"
+  },
+  "automation_podcast_curator": {
+    "message": "Podcast Curator",
+    "description": "[NEEDS TRANSLATION] Translation for automation.podcast_curator"
+  },
+  "automation_template_engine": {
+    "message": "Template Engine",
+    "description": "[NEEDS TRANSLATION] Translation for automation.template_engine"
+  },
+  "automation_audio_generator": {
+    "message": "Audio Generator",
+    "description": "[NEEDS TRANSLATION] Translation for automation.audio_generator"
+  },
+  "automation_domain_router": {
+    "message": "Domain Router",
+    "description": "[NEEDS TRANSLATION] Translation for automation.domain_router"
+  },
+  "automation_auto_researcher": {
+    "message": "The Auto-Researcher",
+    "description": "[NEEDS TRANSLATION] Translation for automation.auto_researcher"
+  },
+  "automation_cleaner": {
+    "message": "The Cleaner (Auto-Archive)",
+    "description": "[NEEDS TRANSLATION] Translation for automation.cleaner"
+  },
+  "automation_new_rule": {
+    "message": "New Rule',\n\n    // Bulk Import\n    'bulk_import.title': 'Bulk Import",
+    "description": "[NEEDS TRANSLATION] Translation for automation.new_rule"
+  },
+  "automation_no_smart_sort_rules": {
+    "message": "No Smart Sort rules configured yet.",
+    "description": "[NEEDS TRANSLATION] Translation for automation.no_smart_sort_rules"
+  },
+  "automation_rule_tag": {
+    "message": "Tag {{tags}}",
+    "description": "[NEEDS TRANSLATION] Translation for automation.rule_tag"
+  },
+  "automation_no_escalator_rules": {
+    "message": "No Escalator rules configured yet.",
+    "description": "[NEEDS TRANSLATION] Translation for automation.no_escalator_rules"
+  },
+  "automation_no_pipeline_rules": {
+    "message": "No pipeline links configured yet.",
+    "description": "[NEEDS TRANSLATION] Translation for automation.no_pipeline_rules"
+  },
+  "automation_rule_audio_in": {
+    "message": "Audio in {{name}}",
+    "description": "[NEEDS TRANSLATION] Translation for automation.rule_audio_in"
+  },
+  "automation_no_podcast_curator_rules": {
+    "message": "No Podcast Curator rules configured yet.",
+    "description": "[NEEDS TRANSLATION] Translation for automation.no_podcast_curator_rules"
+  },
+  "automation_rule_tag_hash": {
+    "message": "Tag #{{tag}}",
+    "description": "[NEEDS TRANSLATION] Translation for automation.rule_tag_hash"
+  },
+  "automation_no_domain_router_rules": {
+    "message": "No Domain Router rules configured yet.",
+    "description": "[NEEDS TRANSLATION] Translation for automation.no_domain_router_rules"
+  },
+  "automation_rule_url_contains": {
+    "message": "URL contains \"{{value}}\"",
+    "description": "[NEEDS TRANSLATION] Translation for automation.rule_url_contains"
+  },
+  "automation_no_cleaner_rules": {
+    "message": "No Cleaner rules configured yet.",
+    "description": "[NEEDS TRANSLATION] Translation for automation.no_cleaner_rules"
+  },
+  "automation_rule_audio_finishes": {
+    "message": "Audio finishes in {{name}}",
+    "description": "[NEEDS TRANSLATION] Translation for automation.rule_audio_finishes"
+  },
+  "automation_no_template_rules": {
+    "message": "No Template rules configured.",
+    "description": "[NEEDS TRANSLATION] Translation for automation.no_template_rules"
+  },
+  "automation_rule_moved_to": {
+    "message": "Moved to \"{{name}}\"",
+    "description": "[NEEDS TRANSLATION] Translation for automation.rule_moved_to"
+  },
+  "automation_rule_tag_added": {
+    "message": "Tag #{{tag}} added",
+    "description": "[NEEDS TRANSLATION] Translation for automation.rule_tag_added"
+  },
+  "automation_rule_title_contains": {
+    "message": "Title contains \"{{value}}\"",
+    "description": "[NEEDS TRANSLATION] Translation for automation.rule_title_contains"
+  },
+  "automation_rule_create_notes": {
+    "message": "Create {{count}} notes",
+    "description": "[NEEDS TRANSLATION] Translation for automation.rule_create_notes"
+  },
+  "automation_no_autogen_rules": {
+    "message": "No Auto-Generate rules configured.",
+    "description": "[NEEDS TRANSLATION] Translation for automation.no_autogen_rules"
+  },
+  "automation_rule_added_to": {
+    "message": "Added to {{name}}",
+    "description": "[NEEDS TRANSLATION] Translation for automation.rule_added_to"
+  },
+  "automation_no_researcher_rules": {
+    "message": "No Researcher rules configured.",
+    "description": "[NEEDS TRANSLATION] Translation for automation.no_researcher_rules"
+  },
+  "automation_rule_requires_sources": {
+    "message": "Requires {{count}} sources',\n    \n    // Automation V2 Card\n    'automation.untitled': 'Untitled Pipeline",
+    "description": "[NEEDS TRANSLATION] Translation for automation.rule_requires_sources"
+  },
+  "automation_actions_count": {
+    "message": "actions",
+    "description": "[NEEDS TRANSLATION] Translation for automation.actions_count"
+  },
+  "automation_actions": {
+    "message": "actions",
+    "description": "[NEEDS TRANSLATION] Translation for automation.actions"
+  },
+  "automation_when": {
+    "message": "When",
+    "description": "[NEEDS TRANSLATION] Translation for automation.when"
+  },
+  "automation_then": {
+    "message": "Then',\n    // 'automation.run_manual': 'Run manually',  // Removed - manual run feature disabled\n    \n    // Automation V2 Messages\n    'automation.created_success': 'Pipeline created successfully",
+    "description": "[NEEDS TRANSLATION] Translation for automation.then"
+  },
+  "automation_updated_success": {
+    "message": "Pipeline updated successfully",
+    "description": "[NEEDS TRANSLATION] Translation for automation.updated_success"
+  },
+  "automation_deleted_success": {
+    "message": "Pipeline deleted successfully",
+    "description": "[NEEDS TRANSLATION] Translation for automation.deleted_success"
+  },
+  "automation_delete_title": {
+    "message": "Delete Pipeline?",
+    "description": "[NEEDS TRANSLATION] Translation for automation.delete_title"
+  },
+  "automation_delete_desc": {
+    "message": "Are you sure you want to delete \"{{name}}\"? This automation will no longer run.",
+    "description": "[NEEDS TRANSLATION] Translation for automation.delete_desc"
+  },
+  "automation_running": {
+    "message": "Running \"{{name}}\"...",
+    "description": "[NEEDS TRANSLATION] Translation for automation.running"
+  },
+  "automation_audio_generation_started": {
+    "message": "Audio generation started',\n    \n    // Automation V2 Action Config\n    'automation.action.select_collection': 'Select Collection",
+    "description": "[NEEDS TRANSLATION] Translation for automation.audio_generation_started"
+  },
+  "automation_action_note_title": {
+    "message": "Note Title",
+    "description": "[NEEDS TRANSLATION] Translation for automation.action.note_title"
+  },
+  "automation_action_note_title_placeholder": {
+    "message": "e.g., Meeting Notes Template",
+    "description": "[NEEDS TRANSLATION] Translation for automation.action.note_title_placeholder"
+  },
+  "automation_action_note_content": {
+    "message": "Note Content",
+    "description": "[NEEDS TRANSLATION] Translation for automation.action.note_content"
+  },
+  "automation_action_note_content_placeholder": {
+    "message": "Enter template content with {{placeholders}}...",
+    "description": "[NEEDS TRANSLATION] Translation for automation.action.note_content_placeholder"
+  },
+  "automation_action_no_config_needed": {
+    "message": "No configuration needed for this action.",
+    "description": "[NEEDS TRANSLATION] Translation for automation.action.no_config_needed"
+  },
+  "automation_add_action": {
+    "message": "Add Action',\n    \n    // Automation V2 - Unified Pipeline System\n    'automation_v2.title': 'Automation Pipelines",
+    "description": "[NEEDS TRANSLATION] Translation for automation.add_action"
+  },
+  "automation_v2_subtitle": {
+    "message": "Create smart workflows: When something happens, automatically run a sequence of actions.",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.subtitle"
+  },
+  "automation_v2_create": {
+    "message": "Create Pipeline",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.create"
+  },
+  "automation_v2_create_first": {
+    "message": "Create Your First Pipeline",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.create_first"
+  },
+  "automation_v2_empty_title": {
+    "message": "No automation pipelines yet",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.empty_title"
+  },
+  "automation_v2_empty_desc": {
+    "message": "Create pipelines to automate your workflow - organize notebooks, generate content, and more.",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.empty_desc"
+  },
+  "automation_v2_error_title": {
+    "message": "Error loading automations",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.error_title"
+  },
+  "automation_v2_error_desc": {
+    "message": "Please refresh the page to try again.",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.error_desc"
+  },
+  "automation_v2_untitled": {
+    "message": "Untitled Pipeline",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.untitled"
+  },
+  "automation_v2_actions_count": {
+    "message": "actions",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.actions_count"
+  },
+  "automation_v2_actions": {
+    "message": "actions',\n    // 'automation_v2.run_manual': 'Run manually',  // Removed - manual run feature disabled\n    'automation_v2.when': 'When",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.actions"
+  },
+  "automation_v2_then": {
+    "message": "Then",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.then"
+  },
+  "automation_v2_delete_title": {
+    "message": "Delete Pipeline?",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.delete_title"
+  },
+  "automation_v2_delete_desc": {
+    "message": "Are you sure you want to delete \"{{name}}\"? This automation will no longer run.",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.delete_desc"
+  },
+  "automation_v2_created_success": {
+    "message": "Pipeline created successfully",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.created_success"
+  },
+  "automation_v2_updated_success": {
+    "message": "Pipeline updated successfully",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.updated_success"
+  },
+  "automation_v2_deleted_success": {
+    "message": "Pipeline deleted successfully",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.deleted_success"
+  },
+  "automation_v2_running": {
+    "message": "Running \"{{name}}\"...",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.running"
+  },
+  "automation_v2_completed": {
+    "message": "Completed: {{name}}",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.completed"
+  },
+  "automation_v2_audio_generation_started": {
+    "message": "Audio generation started',\n    \n    // Triggers\n    'automation.trigger.tag_added': 'Tag is added",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.audio_generation_started"
+  },
+  "automation_trigger_tag_added_desc": {
+    "message": "When a specific tag is applied to a notebook",
+    "description": "[NEEDS TRANSLATION] Translation for automation.trigger.tag_added_desc"
+  },
+  "automation_trigger_moved_to_collection": {
+    "message": "Moved to collection",
+    "description": "[NEEDS TRANSLATION] Translation for automation.trigger.moved_to_collection"
+  },
+  "automation_trigger_moved_to_collection_desc": {
+    "message": "When a notebook is added to a specific collection",
+    "description": "[NEEDS TRANSLATION] Translation for automation.trigger.moved_to_collection_desc"
+  },
+  "automation_trigger_title_contains": {
+    "message": "Title contains text",
+    "description": "[NEEDS TRANSLATION] Translation for automation.trigger.title_contains"
+  },
+  "automation_trigger_title_contains_desc": {
+    "message": "When notebook title matches specific text",
+    "description": "[NEEDS TRANSLATION] Translation for automation.trigger.title_contains_desc"
+  },
+  "automation_trigger_source_added": {
+    "message": "Source is added",
+    "description": "[NEEDS TRANSLATION] Translation for automation.trigger.source_added"
+  },
+  "automation_trigger_source_added_desc": {
+    "message": "When a new source is added to a notebook",
+    "description": "[NEEDS TRANSLATION] Translation for automation.trigger.source_added_desc"
+  },
+  "automation_trigger_audio_generated": {
+    "message": "Audio is generated",
+    "description": "[NEEDS TRANSLATION] Translation for automation.trigger.audio_generated"
+  },
+  "automation_trigger_audio_generated_desc": {
+    "message": "When an audio overview is ready',\n    // 'automation.trigger.manual': 'Manual trigger',  // Removed - manual trigger disabled\n    // 'automation.trigger.manual_desc': 'Only runs when you click the run button',\n    \n    // Actions\n    'automation.action.move_to_collection': 'Move to collection",
+    "description": "[NEEDS TRANSLATION] Translation for automation.trigger.audio_generated_desc"
+  },
+  "automation_category_content": {
+    "message": "Content Generation",
+    "description": "[NEEDS TRANSLATION] Translation for automation.category.content"
+  },
+  "automation_category_distribution": {
+    "message": "Distribution',\n    \n    // Action Config\n    'automation.action.select_collection': 'Select Collection",
+    "description": "[NEEDS TRANSLATION] Translation for automation.category.distribution"
+  },
+  "automation_wizard_edit_title": {
+    "message": "Edit Pipeline",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.edit_title"
+  },
+  "automation_wizard_step_name": {
+    "message": "Name",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.step_name"
+  },
+  "automation_wizard_step_trigger": {
+    "message": "Trigger",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.step_trigger"
+  },
+  "automation_wizard_step_actions": {
+    "message": "Actions",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.step_actions"
+  },
+  "automation_wizard_step_review": {
+    "message": "Review",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.step_review"
+  },
+  "automation_wizard_name_title": {
+    "message": "Name your pipeline",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.name_title"
+  },
+  "automation_wizard_name_desc": {
+    "message": "Give your automation a descriptive name so you can easily identify it later.",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.name_desc"
+  },
+  "automation_wizard_automation_name": {
+    "message": "Pipeline Name",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.automation_name"
+  },
+  "automation_wizard_name_placeholder": {
+    "message": "e.g., Research Workflow",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.name_placeholder"
+  },
+  "automation_wizard_suggestions": {
+    "message": "Suggestions:",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.suggestions"
+  },
+  "automation_wizard_trigger_title": {
+    "message": "Choose a trigger",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.trigger_title"
+  },
+  "automation_wizard_trigger_desc": {
+    "message": "What event should start this automation?",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.trigger_desc"
+  },
+  "automation_wizard_select_tag": {
+    "message": "Select Tag",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.select_tag"
+  },
+  "automation_wizard_choose_tag": {
+    "message": "Choose a tag...",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.choose_tag"
+  },
+  "automation_wizard_select_collection": {
+    "message": "Select Collection",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.select_collection"
+  },
+  "automation_wizard_choose_collection": {
+    "message": "Choose a collection...",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.choose_collection"
+  },
+  "automation_wizard_title_contains": {
+    "message": "Title Contains",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.title_contains"
+  },
+  "automation_wizard_title_placeholder": {
+    "message": "e.g., Research, Meeting, Lecture",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.title_placeholder"
+  },
+  "automation_wizard_title_hint": {
+    "message": "Matches any notebook with this text in the title",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.title_hint"
+  },
+  "automation_wizard_min_sources": {
+    "message": "Minimum Sources (Optional)",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.min_sources"
+  },
+  "automation_wizard_optional": {
+    "message": "Optional",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.optional"
+  },
+  "automation_wizard_min_sources_hint": {
+    "message": "Only trigger if notebook has at least this many sources",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.min_sources_hint"
+  },
+  "automation_wizard_actions_title": {
+    "message": "Add actions",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.actions_title"
+  },
+  "automation_wizard_actions_desc": {
+    "message": "What should happen when the trigger fires? Add one or more actions.",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.actions_desc"
+  },
+  "automation_wizard_selected_actions": {
+    "message": "Selected Actions",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.selected_actions"
+  },
+  "automation_wizard_review_title": {
+    "message": "Review your pipeline",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.review_title"
+  },
+  "automation_wizard_review_desc": {
+    "message": "Double-check your automation before saving.",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.review_desc"
+  },
+  "automation_wizard_summary": {
+    "message": "Summary",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.summary"
+  },
+  "automation_wizard_trigger": {
+    "message": "Trigger",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.trigger"
+  },
+  "automation_wizard_total_actions": {
+    "message": "Total Actions",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.total_actions"
+  },
+  "automation_wizard_status": {
+    "message": "Status",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.status"
+  },
+  "automation_wizard_enabled_on_save": {
+    "message": "Enabled on save',\n    \n    // Automation V2 Action Modals\n    'automation.wizard.audio_config_for_pipeline': 'Audio Generation Pipeline",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.enabled_on_save"
+  },
+  "automation_wizard_select_artifacts": {
+    "message": "Select Artifacts to Generate",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.select_artifacts"
+  },
+  "automation_wizard_artifact_config_desc": {
+    "message": "Choose which documents to create when this automation runs. You can select multiple artifacts and optionally use prompts from your library.",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.artifact_config_desc"
+  },
+  "automation_wizard_error_name_required": {
+    "message": "Please enter a name for this pipeline",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.error_name_required"
+  },
+  "automation_wizard_error_trigger_required": {
+    "message": "Please select a trigger type",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.error_trigger_required"
+  },
+  "automation_wizard_error_trigger_value_required": {
+    "message": "Please configure the trigger",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.error_trigger_value_required"
+  },
+  "automation_wizard_error_action_required": {
+    "message": "Please add at least one action',\n    \n    // Automation V2 Wizard Extra\n    'automation.wizard.select_tag': 'Select Tag",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.error_action_required"
+  },
+  "automation_title": {
+    "message": "Automation Rules",
+    "description": "[NEEDS TRANSLATION] Translation for automation.title"
+  },
+  "automation_untitled": {
+    "message": "Untitled Pipeline",
+    "description": "[NEEDS TRANSLATION] Translation for automation.untitled"
+  },
+  "automation_run_manual": {
+    "message": "Run manually",
+    "description": "[NEEDS TRANSLATION] Translation for automation.run_manual"
+  },
+  "automation_created_success": {
+    "message": "Pipeline created successfully",
+    "description": "[NEEDS TRANSLATION] Translation for automation.created_success"
+  },
+  "automation_v2_title": {
+    "message": "Automation Pipelines",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.title"
+  },
+  "automation_v2_run_manual": {
+    "message": "Run manually",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.run_manual"
+  },
+  "automation_v2_when": {
+    "message": "When",
+    "description": "[NEEDS TRANSLATION] Translation for automation_v2.when"
+  },
+  "automation_trigger_tag_added": {
+    "message": "Tag is added",
+    "description": "[NEEDS TRANSLATION] Translation for automation.trigger.tag_added"
+  },
+  "automation_trigger_manual": {
+    "message": "Manual trigger",
+    "description": "[NEEDS TRANSLATION] Translation for automation.trigger.manual"
+  },
+  "automation_trigger_manual_desc": {
+    "message": "Only runs when you click the run button",
+    "description": "[NEEDS TRANSLATION] Translation for automation.trigger.manual_desc"
+  },
+  "automation_category_organization": {
+    "message": "Organization",
+    "description": "[NEEDS TRANSLATION] Translation for automation.category.organization"
+  },
+  "automation_wizard_create_title": {
+    "message": "Create Pipeline",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.create_title"
+  },
+  "automation_wizard_audio_config_for_pipeline": {
+    "message": "Audio Generation Pipeline",
+    "description": "[NEEDS TRANSLATION] Translation for automation.wizard.audio_config_for_pipeline"
+  }
+}

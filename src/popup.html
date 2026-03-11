@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kortex</title>
+  <script type="module" crossorigin src="/assets/popup-Cc76Mlp1.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/limits-RxtXPAQr.js">
+  <link rel="modulepreload" crossorigin href="/assets/logger-B9c7iWYQ.js">
+  <link rel="modulepreload" crossorigin href="/assets/constants-By1awIY4.js">
+  <link rel="modulepreload" crossorigin href="/assets/messaging-DHn1WZwf.js">
+  <link rel="modulepreload" crossorigin href="/assets/storage-CikIfovT.js">
+  <link rel="modulepreload" crossorigin href="/assets/config-BqJ-H_9b.js">
+  <link rel="stylesheet" crossorigin href="/assets/popup-MxdQlMRq.css">
+</head>
+<body>
+    <div class="main-container">
+
+        <!-- HEADER -->
+        <div class="top-bar">
+            <div class="app-brand">
+                <img src="/icons/icon48.png" alt="Kortex Logo" class="logo">
+                <span class="brand-name">Kortex</span>
+                <span class="version-badge">v2.0</span>
+            </div>
+
+            <div class="header-actions">
+                <button id="upgrade-btn" class="btn-upgrade">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20"/></svg>
+                    Upgrade
+                </button>
+
+                <button id="open-prompts-btn" class="btn-secondary" title="Prompt Library">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><line x1="9" y1="9" x2="15" y2="9"/><line x1="9" y1="13" x2="15" y2="13"/></svg>
+                    Prompts
+                </button>
+
+            <div class="settings-menu">
+                <button id="settings-toggle-btn" class="icon-button">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.38a2 2 0 0 0-.73-2.73l-.15-.1a2 2 0 0 1-1-1.72v-.51a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+                    </button>
+                    
+                    <div id="settings-dropdown" class="dropdown-content">
+                        <!-- General -->
+                        <div class="dropdown-section-label">General</div>
+                        <button id="manage-features-btn" class="dropdown-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                            Manage Features
+                        </button>
+                        <button id="manage-notebooks-dropdown-btn" class="dropdown-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                            Manage Notebooks
+                        </button>
+                        
+                        <!-- Billing -->
+                        <div class="dropdown-section-label">Billing</div>
+                    <button id="manage-btn" class="dropdown-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+                        Manage Subscription
+                    </button>
+                        <button id="claim-purchase-btn" class="dropdown-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6H4"/><path d="M20 12H4"/><path d="M20 18H4"/></svg>
+                            Claim Purchase
+                        </button>
+                        <button id="custom-subscription-btn" class="dropdown-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                            Custom Subscription
+                        </button>
+                        
+                        <!-- Support -->
+                        <div class="dropdown-section-label">Support</div>
+                    <button id="docs-btn" class="dropdown-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                        Documentation
+                    </button>
+                        <button id="tutorial-btn" class="dropdown-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            Tutorial
+                        </button>
+                    <button id="feature-request-btn" class="dropdown-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                        Feature Request
+                    </button>
+                        <button id="contact-us-btn" class="dropdown-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        Contact Us
+                    </button>
+                    <button id="visit-website-btn" class="dropdown-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                        Visit Website
+                    </button>
+
+                        <div class="dropdown-divider"></div>
+                        <button id="sign-out-btn" class="dropdown-item text-red">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+                         Sign Out
+                    </button>
+                        <button id="delete-account-btn" class="dropdown-item text-red">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></svg>
+                            Delete Account
+                        </button>
+                    </div>
+                    </div>
+            </div>
+        </div>
+
+        <div id="view-container">
+            <!-- LOGGED OUT VIEW -->
+            <div id="logged-out-view" class="view">
+                <div class="empty-state">
+                    <div class="empty-icon-bg">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+                    </div>
+                    <h3>Welcome to Kortex</h3>
+                    <p>Sign in to sync your notebooks and unlock advanced features.</p>
+                    <span id="login-error-message" class="error-banner" style="display: none;"></span>
+                </div>
+
+                <div class="auth-buttons">
+                        <button id="sign-in-btn" class="btn-google">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="G" class="google-icon" style="width:18px;"/>
+                        Continue with Google
+                        </button>
+                    <div class="divider-text">or</div>
+                        <button id="email-login-btn" class="btn-email">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        Continue with Email
+                        </button>
+                </div>
+            </div>
+
+            <!-- LOGGED IN VIEW -->
+            <div id="logged-in-view" class="view" style="display: none;">
+                
+                <!-- Account Card -->
+                <div class="account-card">
+                     <div class="user-info">
+                         <div class="avatar-placeholder">
+                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                         </div>
+                         <div class="user-details">
+                             <span id="user-email" class="email-text">...</span>
+                             <span id="user-tier-pill" class="badge badge-basic">Basic</span>
+                         </div>
+                     </div>
+                </div>
+
+                <!-- Usage Limits -->
+                <div id="usage-limits" class="limit-card-container" style="display: none; margin-top: 12px;">
+
+                    <div id="source-view-limit-item" class="limit-card">
+                         <div class="limit-card-header">
+                            <span class="limit-card-icon">📄</span>
+                            <span class="limit-card-label">Source Views</span>
+                        </div>
+                        <div class="limit-card-progress-bar">
+                            <div id="source-view-progress" class="limit-card-progress"></div>
+                        </div>
+                        <div id="source-view-count" class="limit-card-count">0 / 5</div>
+                    </div>
+                    <div id="import-limit-item" class="limit-card">
+                        <div class="limit-card-header">
+                            <span class="limit-card-icon">📥</span>
+                            <span class="limit-card-label">Imports</span>
+                        </div>
+                        <div class="limit-card-progress-bar">
+                            <div id="import-progress" class="limit-card-progress"></div>
+                        </div>
+                        <div id="import-count" class="limit-card-count">0 / 10</div>
+                    </div>
+                    <div id="export-limit-item" class="limit-card">
+                        <div class="limit-card-header">
+                            <span class="limit-card-icon">📤</span>
+                            <span class="limit-card-label">Exports</span>
+                        </div>
+                        <div class="limit-card-progress-bar">
+                            <div id="export-progress" class="limit-card-progress"></div>
+                        </div>
+                        <div id="export-count" class="limit-card-count">0 / 10</div>
+                    </div>
+                    <div id="prompt-limit-item" class="limit-card">
+                        <div class="limit-card-header">
+                            <span class="limit-card-icon">💬</span>
+                            <span class="limit-card-label">Prompts</span>
+                        </div>
+                        <div class="limit-card-progress-bar">
+                            <div id="prompt-progress" class="limit-card-progress"></div>
+                        </div>
+                        <div id="prompt-count" class="limit-card-count">0 / 10</div>
+                    </div>
+                </div>
+
+                <!-- Account Selector -->
+                <div id="notebooklm-account-selector" class="selector-box" style="display: none;">
+                    <label class="selector-label">NotebookLM Account</label>
+                    <div class="select-wrapper">
+                        <select id="notebooklm-account-dropdown" class="modern-select">
+                            <option value="">Loading accounts...</option>
+                        </select>
+                        <svg class="select-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </div>
+                    <div id="account-status" class="status-msg"></div>
+                </div>
+
+                <!-- Import Current Page Section -->
+                <div id="import-section" class="selector-box" style="display: none; margin-top: 10px;">
+                    <label class="selector-label">Import Current Page</label>
+                    <div class="custom-dropdown" id="import-notebook-dropdown">
+                        <div class="dropdown-selected" id="import-notebook-selected">
+                            <span class="selected-text">Select a notebook...</span>
+                            <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        </div>
+                        <div class="dropdown-options-container" id="import-notebook-options-container">
+                            <div class="dropdown-search-wrapper">
+                                <svg class="search-icon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                                <input type="text" id="import-notebook-search" class="dropdown-search-input" placeholder="Search notebooks..." autocomplete="off">
+                            </div>
+                            <div class="dropdown-list" id="import-notebook-list">
+                                <!-- Options will be populated here -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="import-actions-row">
+                        <button id="import-current-page-btn" class="btn-primary" style="flex: 8; display: flex; justify-content: center; align-items: center; gap: 6px;">
+                            <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+                            Import to Notebook
+                        </button>
+                        <button id="quick-import-btn" class="btn-outline" style="flex: 2; display: flex; justify-content: center; align-items: center;" title="Quick Import">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                        </button>
+                        <button id="capture-btn" class="btn-outline" style="flex: 2; display: flex; justify-content: center; align-items: center;" title="Capture Page">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                                <circle cx="12" cy="13" r="4"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div id="import-status" class="status-msg" style="margin-top: 4px;"></div>
+                    
+                    <!-- Capture Progress Widget (hidden by default) -->
+                    <!-- Capture Progress Widget (hidden by default) -->
+                    <div id="capture-progress-widget" style="display: none; margin-top: 12px; padding: 16px; background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow-md);">
+                        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+                            <div style="width: 32px; height: 32px; background: var(--primary-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                            </div>
+                            <div>
+                                <div style="font-weight: 600; font-size: 14px; color: var(--text-main);">Capturing Page...</div>
+                                <div id="capture-progress-text" style="font-size: 12px; color: var(--text-muted);">
+                                    Screenshot 0 / 0
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div style="width: 100%; height: 6px; background: var(--bg-body); border-radius: 3px; margin-bottom: 12px; overflow: hidden; border: 1px solid var(--border);">
+                            <div id="capture-progress-bar" style="height: 100%; width: 0%; background: var(--primary); border-radius: 3px; transition: width 0.3s ease;"></div>
+                        </div>
+
+                        <button id="capture-cancel-btn" style="width: 100%; padding: 8px; background: white; border: 1px solid var(--danger); color: var(--danger); border-radius: 6px; font-size: 12px; font-weight: 600; cursor: pointer; transition: all 0.2s; display: flex; align-items: center; justify-content: center; gap: 6px;">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2" /><line x1="9" y1="9" x2="15" y2="15" /><line x1="15" y1="9" x2="9" y2="15" /></svg>
+                            Stop & Generate PDF
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Usage Dashboard (Grid Layout) -->
+              
+                <!-- Main Action -->
+                <div class="action-area">
+                    <button id="manage-notebooks-btn" class="btn-primary-large">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                        Manage Notebooks
+                    </button>
+                </div>
+            </div>
+
+            <!-- PROMPT LIBRARY VIEW -->
+            <div id="prompt-library-view" class="view" style="display: none;">
+                <div class="library-header">
+                    <button class="btn-icon" id="library-back-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+                    </button>
+                    <div class="library-title">Prompt Library</div>
+                    <div class="library-actions">
+                        <button class="btn-icon" id="add-prompt-btn" title="Add New Prompt">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="search-filter-bar">
+                    <div class="search-input-wrapper">
+                        <svg class="search-icon-small" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                        <input type="text" id="library-search" class="library-search-input" placeholder="Search prompts...">
+                    </div>
+                    <div style="display: flex; gap: 8px; align-items: center;">
+                        <select id="library-filter" class="filter-dropdown" style="flex: 1; min-width: 0;">
+                            <option value="all">All Folders</option>
+                        </select>
+                        <div id="library-tag-filter-container" class="custom-select-wrapper" style="flex: 1; position: relative; min-width: 0;">
+                            <div class="custom-select-trigger filter-dropdown">
+                                <span id="tag-filter-label">All Tags</span>
+                                <div class="arrow"></div>
+                            </div>
+                            <div class="custom-options" style="display: none;">
+                                <!-- Options will be populated by JS -->
+                            </div>
+                        </div>
+                        <button id="library-fav-filter" class="btn-icon" title="Show Favorites Only" style="border: 1px solid var(--border); background: var(--bg-input); flex-shrink: 0; width: 34px; height: 34px; padding: 0;">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                        </button>
+                    </div>
+                </div>
+                <div id="popup-prompt-list"></div>
+                <!-- Editor Container (Dynamically rendered) -->
+            </div>
+
+            <!-- LOADING VIEW -->
+            <div id="loading-view" class="view" style="display: none;">
+                <div class="loading-state">
+                    <div class="spinner-modern"></div>
+                    <p id="loading-text">Connecting to Kortex...</p>
+                    <span id="loading-error-message" class="error-banner" style="display: none;"></span>
+                </div>
+            </div>
+        </div> 
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <div class="footer-links">
+                <a href="#" id="support-link" class="footer-link">
+                   Support
+            </a>
+                <span class="dot">•</span>
+                <a href="https://chromewebstore.google.com/detail/kortex/hdapplggdhndkblofffknpmnnnnbncbn" id="rate-link" class="footer-link" target="_blank">
+                    Rate Us
+                </a>
+                <span class="dot">•</span>
+                <a href="https://buymeacoffee.com/kortexlm" id="coffee-link" class="footer-link highlight" target="_blank">
+                    ☕ Buy Coffee
+            </a>
+            </div>
+            <span class="version-id">v2.0.0</span>
+        </div>
+
+        <!-- MODALS -->
+        <div id="feature-management-modal" class="modal-overlay">
+            <div class="modal-card">
+                <div class="modal-header">
+                    <h2>Manage Features</h2>
+                    <button id="close-feature-modal" class="modal-close-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <p class="modal-description">Toggle features to customize your Kortex interface.</p>
+                    <div class="feature-list" id="feature-list">
+                        <!-- Features will be dynamically generated here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="claim-purchase-modal" class="modal-overlay">
+            <div class="modal-card">
+                <div class="modal-header">
+                    <h2>Claim Purchase</h2>
+                    <button id="close-claim-purchase-modal" class="modal-close-btn" aria-label="Close claim purchase modal">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form id="claim-purchase-form">
+                        <p class="modal-description">Enter the same details used during checkout.</p>
+
+                        <div class="form-group">
+                            <label for="claim-purchase-email" style="font-size:12px; font-weight:600; color:var(--text-muted);">Checkout Email</label>
+                            <input type="email" id="claim-purchase-email" name="email" class="input-modern" placeholder="you@example.com" required>
+                        </div>
+
+                        <div class="form-group" style="margin-top:10px;">
+                            <label for="claim-purchase-payment-id" style="font-size:12px; font-weight:600; color:var(--text-muted);">Payment ID / Order ID</label>
+                            <input type="text" id="claim-purchase-payment-id" name="paymentId" class="input-modern" placeholder="e.g. pay_0NY7dNmcuGNd36K2dPwTe" required>
+                        </div>
+
+                        <div id="claim-purchase-error" class="error-banner" style="display: none;"></div>
+
+                        <div class="modal-actions">
+                            <button type="button" id="cancel-claim-purchase-btn" class="btn-ghost">Cancel</button>
+                            <button type="submit" id="submit-claim-purchase-btn" class="btn-primary">Claim Purchase</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div id="support-modal" class="modal-overlay">
+            <div class="modal-card">
+                <div class="modal-header">
+                    <h2 id="support-modal-title">Contact Support</h2>
+                    <button id="close-support-modal" class="modal-close-btn">
+                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form id="support-form">
+                        <input type="hidden" id="support-request-type" name="requestType" value="support">
+                        <div class="form-group">
+                            <label for="support-subject" style="font-size:12px; font-weight:600; color:var(--text-muted);">Subject</label>
+                            <input type="text" id="support-subject" name="subject" class="input-modern" placeholder="How can we help?" required>
+                        </div>
+                        <div class="form-group" style="margin-top:10px;">
+                            <label for="support-query" style="font-size:12px; font-weight:600; color:var(--text-muted);">Message</label>
+                            <textarea id="support-query" name="query" rows="5" class="input-modern" placeholder="Describe your issue..." required></textarea>
+                        </div>
+                        <div id="support-error" class="error-banner" style="display: none;"></div>
+                        <div id="support-success" class="success-banner" style="display: none;">
+                            <p style="margin:0;">✓ Thank you! Your request has been submitted. We'll get back to you soon.</p>
+                        </div>
+                        <div class="modal-actions">
+                            <button type="button" id="cancel-support-btn" class="btn-ghost">Cancel</button>
+                            <button type="submit" id="submit-support-btn" class="btn-primary">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+    </div> 
+</body>
+</html>

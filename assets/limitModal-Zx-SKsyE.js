@@ -1,0 +1,1 @@
+import{FEATURE_LIMITS as u}from"./limits-RxtXPAQr.js";function b({type:e="export",limit:l=e==="export"?u.export.basic:u.import.basic}){const c=document.getElementById("kortex-limit-modal");c&&c.remove();return}export{b as showLimitModal};

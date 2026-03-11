@@ -1,0 +1,17 @@
+{
+  "@@locale": {
+    "message": "tr"
+  },
+  "appName": {
+    "message": "Kortex-NotebookLM",
+    "description": "Chrome Web Store ve tarayicida gorunen uzanti adi"
+  },
+  "appDescription": {
+    "message": "NotebookLM'yi bilgi merkezinize donusturun. Istemleri kaydedin, sohbetleri disa aktarın ve tum etkilesimlerinizi duzenli sekilde yonetin.",
+    "description": "Chrome Web Store'da gorunen uzanti aciklamasi"
+  },
+  "brandName": {
+    "message": "Kortex",
+    "description": "Popup ve arayuzde gorunen marka adi"
+  }
+}

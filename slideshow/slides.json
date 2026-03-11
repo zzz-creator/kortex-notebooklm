@@ -1,0 +1,15 @@
+{
+  "version": "2026-03-01.2",
+  "slides": [
+    {
+      "image": "darkmode.png",
+      "title": "Dark Mode",
+      "description": "You can now switch to dark mode in settings! We hope this makes it easier on your eyes during those late night prompt engineering sessions."
+    },
+    {
+      "image": "new_lang.png",
+      "title": "New Language Support",
+      "description": "We've added support for German, Italian, and Turkish for dashboard display!"
+    }
+  ]
+}

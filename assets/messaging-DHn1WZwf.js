@@ -1,0 +1,1 @@
+function t(r,e=null){return new Promise((n,s)=>{chrome.runtime.sendMessage({type:r,data:e},o=>{if(chrome.runtime.lastError)return s(new Error(chrome.runtime.lastError.message));n(o)})})}export{t as s};

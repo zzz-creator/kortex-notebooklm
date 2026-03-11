@@ -1,0 +1,19 @@
+{
+  "@@locale": {
+    "message": "de"
+  },
+
+  "appName": {
+    "message": "Kortex-NotebookLM",
+    "description": "Extension name displayed in Chrome Web Store and browser"
+  },
+  "appDescription": {
+    "message": "Verwandeln Sie NotebookLM in Ihr ultimatives Wissenszentrum. Speichern Sie Prompts, exportieren Sie Chats und organisieren Sie alle Ihre Interaktionen nahtlos.",
+    "description": "Extension description displayed in Chrome Web Store"
+  },
+
+  "brandName": {
+    "message": "Kortex",
+    "description": "Brand name displayed in popup and UI"
+  }
+}
